@@ -13,6 +13,7 @@ Tap the **gear** at the top right.
 - **Podcasts:** Wi-Fi only, checking in the background, space for downloads, cleanup, copying downloads to a folder.
 - **Backup:** see "Backup, restore and sync".
 - **Temperature:** the temperature log.
+- **Playback log:** every pause, resume and gap in the sound, with why it happened (see Troubleshooting).
 
 ## Sound
 

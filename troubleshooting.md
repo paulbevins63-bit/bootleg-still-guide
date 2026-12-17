@@ -20,6 +20,19 @@ Tap the status gauge, then **Check shows now**. If one show keeps failing, its s
 
 It resumes whatever you used last, including Read Aloud. Start what you want once from the app.
 
+## Playing stops for a few seconds, then carries on
+
+Look at **Settings → Playback log**. It notes every pause and resume and why it happened, kept for 7 days:
+
+- **Pause** or **Play**, with what did it: a button or control, the output going away, or another app.
+- **Media button:** a press from a headset, car or watch, and which part of the phone passed it on.
+- **Held:** another app (directions, an assistant, a notification or a call) had the sound for a moment.
+- **Waited for audio:** the player stopped to load, for 1 second or more. "Streaming" points to a weak signal; downloading the episode avoids it.
+- **Gap in the sound:** the sound ran dry for a moment while playing.
+- **Output connected** or **disconnected:** a Bluetooth device or headphones coming and going.
+
+If the sound dropped out but the log shows nothing at that time, the player kept playing and the sound was lost on its way to you: in a car, usually the Bluetooth adapter or an FM transmitter's signal. **Share the log** sends it as text.
+
 ## The phone gets warm
 
 Playing shouldn't warm the phone. Whisper does, and rests when it gets warm. To find out what happened, see the temperature log in **Settings → Temperature**.
