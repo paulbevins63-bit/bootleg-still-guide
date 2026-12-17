@@ -7,6 +7,17 @@ Bootleg Still plays podcasts, audiobooks, music and live radio, reads books and 
 
 ![Home, with the copper porthole player](images/home.png)
 
+## The start screen
+
+When you open Bootleg Still from its icon, the start screen greets you: a copper still with a button for every part of the app. Tap one to go straight there.
+
+![The start screen](images/start.png)
+
+- **The porthole** in the still shows what you were last listening to. Tap it, or **Continue**, to carry on.
+- **Back** takes you to Home.
+- To see it again, choose **Start screen** from the **Home ▾** menu.
+- Rather go straight to Home? Turn off **Settings → Moving around → Start screen**.
+
 ## Finding your way around
 
 Four tabs run along the bottom:
