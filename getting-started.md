@@ -36,7 +36,7 @@ At the top right of each tab:
 
 ## The rest of Bootleg Still
 
-The shortcuts further down Home open the other parts: **Read Aloud**, **Radio**, **Audiobooks & music**, **Books & documents** and **Whisper**. Each has its own page in this guide.
+Tap **Home ▾** at the top left for a list of Bootleg Still's other parts: **Read Aloud**, **Radio**, **Audiobooks & music**, **Books & documents** and **Whisper**. Choose one to go straight there; Back brings you home. The same shortcuts are also further down Home. Each part has its own page in this guide.
 
 ## The mini-player
 
