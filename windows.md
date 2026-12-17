@@ -5,6 +5,15 @@ title: The Windows app and Play on my PC
 
 Bootleg Still also runs on Windows, with the same podcasts, Up Next, radio, audiobooks, reading shelf, Read Aloud and Whisper.
 
+## The start screen
+
+The Windows app opens on the same start screen as the phone: the copper still, with a button for each part. Its porthole shows what you were last listening to; click it, or **Continue**, to carry on.
+
+![The start screen on Windows](images/windows-start.png)
+
+- The **Start** button at the top of the window brings it back.
+- Untick **Show this when Bootleg Still opens** to go straight to your shows.
+
 ## Keeping it in step with your phone
 
 1. In the Windows app, choose **Sign in with Google Drive**.
