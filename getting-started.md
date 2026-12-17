@@ -1,0 +1,43 @@
+---
+title: Getting started
+---
+# Getting started
+
+Bootleg Still plays podcasts, audiobooks, music and live radio, reads books and web pages aloud, and turns speech into text with Whisper. It's built to work from what's saved on your phone: once an episode or book is downloaded, it plays with no connection at all.
+
+![Home, with the copper porthole player](images/home.png)
+
+## Finding your way around
+
+Four tabs run along the bottom:
+
+- **Home**: the player, your Up Next in brief, and the newest episodes from the shows you follow.
+- **Up Next**: everything queued to play, in order.
+- **Discover**: search for new podcasts.
+- **Library**: your shows, playlists, favourites, bookmarks, downloads and history.
+
+You can also swipe left or right between the tabs. Turn that off in **Settings** if it gets in your way.
+
+At the top right of each tab:
+
+- the **status gauge** (on Home) shows downloads and show checks at a glance; tap it for details;
+- **+** adds podcasts;
+- **?** opens this guide and About;
+- the **gear** opens Settings.
+
+## Your first show
+
+1. Tap **+** (Add podcasts) at the top of Home.
+2. Choose **Search by name** and type the show's name.
+3. Tap **Follow** beside the show.
+4. Its newest episodes appear on Home. Tap **Play** on one: it downloads, then plays.
+
+> Already use another podcast app? Export your subscription list from it (an OPML file) and choose **Import your subscription list** under Add podcasts. See "Find and follow podcasts".
+
+## The rest of Bootleg Still
+
+The shortcuts further down Home open the other parts: **Read Aloud**, **Radio**, **Audiobooks & music**, **Books & documents** and **Whisper**. Each has its own page in this guide.
+
+## The mini-player
+
+When you leave the porthole on Home, a small player stays at the bottom of the screen. Tap it to open the full player; its button plays and pauses.

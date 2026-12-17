@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}Bootleg Still Help</title>
+  <link rel="icon" href="{{ site.baseurl }}/images/icon.png">
+  <link rel="stylesheet" href="{{ site.baseurl }}/style.css">
+</head>
+<body>
+  <header><a href="{{ site.baseurl }}/"><img src="{{ site.baseurl }}/images/icon.png" alt=""> Bootleg Still Help</a></header>
+  <div class="wrap">
+    <nav><ul>
+      <li><a href="{{ site.baseurl }}/getting-started.html"{% if page.url == "/getting-started.html" %} class="here"{% endif %}>Getting started</a></li>
+      <li><a href="{{ site.baseurl }}/play.html"{% if page.url == "/play.html" %} class="here"{% endif %}>Play and control what's playing</a></li>
+      <li><a href="{{ site.baseurl }}/up-next.html"{% if page.url == "/up-next.html" %} class="here"{% endif %}>Up Next: your listening queue</a></li>
+      <li><a href="{{ site.baseurl }}/add-podcasts.html"{% if page.url == "/add-podcasts.html" %} class="here"{% endif %}>Find and follow podcasts</a></li>
+      <li><a href="{{ site.baseurl }}/downloads.html"{% if page.url == "/downloads.html" %} class="here"{% endif %}>Downloads, Wi-Fi and storage</a></li>
+      <li><a href="{{ site.baseurl }}/library.html"{% if page.url == "/library.html" %} class="here"{% endif %}>Your library: shows, playlists and history</a></li>
+      <li><a href="{{ site.baseurl }}/show-rules.html"{% if page.url == "/show-rules.html" %} class="here"{% endif %}>Rules for each show</a></li>
+      <li><a href="{{ site.baseurl }}/chapters-transcripts.html"{% if page.url == "/chapters-transcripts.html" %} class="here"{% endif %}>Chapters, transcripts and bookmarks</a></li>
+      <li><a href="{{ site.baseurl }}/audiobooks-music.html"{% if page.url == "/audiobooks-music.html" %} class="here"{% endif %}>Audiobooks and music</a></li>
+      <li><a href="{{ site.baseurl }}/radio.html"{% if page.url == "/radio.html" %} class="here"{% endif %}>Radio</a></li>
+      <li><a href="{{ site.baseurl }}/books.html"{% if page.url == "/books.html" %} class="here"{% endif %}>Books and documents</a></li>
+      <li><a href="{{ site.baseurl }}/read-aloud.html"{% if page.url == "/read-aloud.html" %} class="here"{% endif %}>Read Aloud</a></li>
+      <li><a href="{{ site.baseurl }}/whisper.html"{% if page.url == "/whisper.html" %} class="here"{% endif %}>Whisper: transcribe on the phone</a></li>
+      <li><a href="{{ site.baseurl }}/car-headset.html"{% if page.url == "/car-headset.html" %} class="here"{% endif %}>In the car, headsets and the lock screen</a></li>
+      <li><a href="{{ site.baseurl }}/backup-sync.html"{% if page.url == "/backup-sync.html" %} class="here"{% endif %}>Backup, restore and sync</a></li>
+      <li><a href="{{ site.baseurl }}/windows.html"{% if page.url == "/windows.html" %} class="here"{% endif %}>The Windows app and Play on my PC</a></li>
+      <li><a href="{{ site.baseurl }}/settings.html"{% if page.url == "/settings.html" %} class="here"{% endif %}>Settings, colours and the temperature log</a></li>
+      <li><a href="{{ site.baseurl }}/troubleshooting.html"{% if page.url == "/troubleshooting.html" %} class="here"{% endif %}>Troubleshooting and quick answers</a></li>
+      <li><a href="{{ site.baseurl }}/about.html"{% if page.url == "/about.html" %} class="here"{% endif %}>About Bootleg Still</a></li>
+    </ul></nav>
+    <main>
+{{ content }}
+    </main>
+  </div>
+  <footer>Bootleg Still is a Kentucky Bootleggers app. Offline by Design.</footer>
+</body>
+</html>

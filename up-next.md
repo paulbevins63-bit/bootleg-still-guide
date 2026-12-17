@@ -1,0 +1,35 @@
+---
+title: "Up Next: your listening queue"
+---
+# Up Next: your listening queue
+
+![Up Next](images/up-next.png)
+
+Up Next is what plays after the current episode, in order. Home shows the next few; the **Up Next** tab shows them all.
+
+## Adding to Up Next
+
+- Tap the **add to Up Next** button on any episode.
+- **Add episodes** (on Home and in Up Next) lists every unplayed episode of your shows, newest first, to pick from.
+- On a show's page, **Queue unplayed** puts that show's unplayed episodes right after the one playing.
+
+## Arranging
+
+- Each row has **Remove**, **Up**, **Down** and a drag handle.
+- **Hold a row** for Play now, Jump up 10, Move to top and Move to bottom.
+- **Select** picks several rows to move or remove together.
+- Every removal can be undone from the message that appears.
+
+## What's on the phone
+
+Each row is marked **downloaded**, **downloading**, **waiting** or **failed**. No mark means it isn't on the phone yet. **Download Up Next** under the time left fetches the rest, in order, and tells you the space it needs first.
+
+## Saved queues
+
+Save Up Next under a name and bring it back later, adding it to the end or replacing what's there. When Up Next is cleared or replaced, what was there is kept as **Previous Up Next**, so you can put it back.
+
+## After Up Next
+
+When the last item finishes, Bootleg Still carries on with your **oldest downloaded episode you haven't heard**. They're listed under "After Up Next", with a switch to turn this off.
+
+> The top of Up Next shows the listening time left at your current speed, and when you'll be done.

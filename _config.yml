@@ -1,0 +1,7 @@
+title: Bootleg Still Help
+description: The user guide for Bootleg Still, a Kentucky Bootleggers app. Offline by Design.
+markdown: kramdown
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+exclude: [README.md]
