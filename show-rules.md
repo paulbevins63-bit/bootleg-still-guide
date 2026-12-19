@@ -16,4 +16,4 @@ Every show follows your general settings until you give it its own. On a show's 
 
 The show's page says in one line which of these are its own.
 
-> To set several shows at once, put them in a folder or give them a tag, then choose **Settings for these shows** in Library.
+> To set several shows at once, put them in a playlist or give them a tag, choose it in Library, then tap **Settings for these shows**.

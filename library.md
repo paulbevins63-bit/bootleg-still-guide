@@ -7,9 +7,9 @@ title: "Your library: shows, playlists and history"
 
 The **Library** tab holds everything you follow and keep:
 
-- **Shows:** every show you follow. Hold one for its quick menu: downloads, Wi-Fi, folder and tags.
+- **Shows:** every show you follow. Hold one for its quick menu: its playlist, downloads, Wi-Fi and tags.
 - **Favourites** and **Bookmarks.**
-- **Playlists:** smart playlists that fill themselves.
+- **Smart playlists:** lists playlists that fill themselves from rules.
 - **Downloads.**
 - **History:** what you've played, newest first, grouped by day.
 - **Statistics:** how long you've listened, by show and by week.
@@ -18,13 +18,15 @@ The **Library** tab holds everything you follow and keep:
 
 The search button finds words in episode titles and show notes across all your shows. Filter by unplayed, in progress or downloaded.
 
-## Folders and tags
+The **Playlist** button at the top narrows Library to one playlist's shows. See "Playlists: group your shows".
 
-Put a show in one folder and give it any tags (hold it, then **Folder and tags**). Library can then show one folder or tag. With a folder or tag chosen, **Settings for these shows** sets downloads and speed for all of them at once.
+## Tags
+
+Give a show any tags (hold it, then **Tags**), and Library can show one tag. With a playlist or tag chosen, **Settings for these shows** sets downloads and speed for all of them at once.
 
 ## Smart playlists
 
-**Library → Playlists → New** builds a list from rules: words in the title, a folder, a tag, unplayed, downloaded, a length range, newest or oldest first. It updates itself. **Add to Up Next** queues what it holds.
+**Library → Smart playlists → New** builds a list from rules: words in the title, a playlist of shows, a tag, unplayed, downloaded, a length range, newest or oldest first. It updates itself. **Add to Up Next** queues what it holds.
 
 ## Played and favourites
 

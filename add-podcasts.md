@@ -14,6 +14,8 @@ Type a show's name. Results come from Apple's public podcast directory. The **Di
 - **Follow** beside a show follows it right there, and the button becomes a checkmark. Tap the checkmark to unfollow.
 - **The show's name** opens its information: what it's about and its episodes. Looking doesn't follow it. Tap **Subscribe** there to follow it, or **Unsubscribe** if you already do.
 
+> A show you follow while a playlist is chosen joins that playlist.
+
 ## Add by RSS address
 
 Paste the show's feed address. A show's **website** works too: Bootleg Still finds the feed the site points to.

@@ -20,12 +20,15 @@ When you open Bootleg Still from its icon, the start screen greets you: a copper
 
 ## Finding your way around
 
-Four tabs run along the bottom:
+Five tabs run along the bottom:
 
 - **Home**: the player, your Up Next in brief, and the newest episodes from the shows you follow.
 - **Up Next**: everything queued to play, in order.
+- **Episodes**: everything your shows released in the last 31 days.
 - **Discover**: search for new podcasts.
 - **Library**: your shows, playlists, favourites, bookmarks, downloads and history.
+
+Under the title of Home, Up Next, Episodes and Library, the **Playlist** button switches between your playlists of shows, such as Fiction or News. See "Playlists: group your shows".
 
 You can also swipe left or right between the tabs. Turn that off in **Settings** if it gets in your way.
 

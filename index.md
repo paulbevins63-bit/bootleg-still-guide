@@ -11,6 +11,7 @@ Bootleg Still plays podcasts, audiobooks, music and live radio, reads books and 
 - [Play and control what's playing](play.html)
 - [Up Next: your listening queue](up-next.html)
 - [Find and follow podcasts](add-podcasts.html)
+- [Playlists: group your shows](playlists.html)
 - [Downloads, Wi-Fi and storage](downloads.html)
 - [Your library: shows, playlists and history](library.html)
 - [Rules for each show](show-rules.html)

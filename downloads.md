@@ -33,7 +33,7 @@ The brass dial at the top right of Home shows what's happening: a count while do
 
 ## Library → Downloads
 
-Everything downloaded or waiting, with **Cancel waiting** and **Clean up now**.
+Everything downloaded or waiting (in the playlist you've chosen), with **Cancel waiting** and **Clean up now**.
 
 ## Keeping a copy
 

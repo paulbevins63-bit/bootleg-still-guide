@@ -10,8 +10,12 @@ Up Next is what plays after the current episode, in order. Home shows the next f
 ## Adding to Up Next
 
 - Tap the **add to Up Next** button on any episode.
-- **Add episodes** (on Home and in Up Next) lists every unplayed episode of your shows, newest first, to pick from.
+- The **Episodes** tab lists what your shows released in the last 31 days, newest first, to pick from.
 - On a show's page, **Queue unplayed** puts that show's unplayed episodes right after the one playing.
+
+## One for each playlist
+
+Each playlist has its own Up Next, in its own order and at its own place. The **Playlist** button under the title switches between them. See "Playlists: group your shows".
 
 ## Arranging
 
@@ -30,6 +34,6 @@ Save Up Next under a name and bring it back later, adding it to the end or repla
 
 ## After Up Next
 
-When the last item finishes, Bootleg Still carries on with your **oldest downloaded episode you haven't heard**. They're listed under "After Up Next", with a switch to turn this off.
+When the last item finishes, Bootleg Still carries on with your **oldest downloaded episode you haven't heard** (from the same playlist, if you're in one). They're listed under "After Up Next", with a switch to turn this off.
 
 > The top of Up Next shows the listening time left at your current speed, and when you'll be done.
