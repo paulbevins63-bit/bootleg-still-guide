@@ -13,9 +13,25 @@ Many shows mark chapters. Bootleg Still finds them in the publisher's chapter fi
 
 ## Transcripts
 
-When a show publishes a transcript, the episode's page offers **Transcript**. The words follow along as it plays; tap a line to jump there. **Read Aloud** can read it too.
+On the phone, tap **Transcript**. It is in three places:
 
-For shows with no transcript, **Whisper** can make one on the phone. See "Whisper".
+- In the full player, beside **Up Next**.
+- On an episode's page (**Read the transcript**, or **Make a transcript**).
+- In an episode's ⋮ menu.
+
+If the show publishes a transcript, or you have made one, it is listed under **Ready to read**. In a show's own transcript the words follow along as it plays; tap a line to jump there.
+
+### Making one
+
+1. Tap **Transcript**, and choose how much:
+   - **All of it.**
+   - **The last 5 minutes you heard:** what was said just before the place you are at. It can be 1, 5, 10 or 20 minutes.
+   - **This chapter,** when the show marks chapters.
+   - **Choose from and to,** for any other part.
+2. Tap **Make transcript**. Each choice says about how long it takes: five minutes of sound takes about a minute.
+3. Carry on with something else. When it is ready, a notification opens it.
+
+The first time, the phone also downloads the speech model it needs (141 MB), once. The words are worked out on your phone by Whisper; nothing is sent anywhere. See "Whisper".
 
 ## Bookmarks
 

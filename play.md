@@ -30,6 +30,7 @@ If you drag or skip into the last 15 seconds, the player stops short and asks: *
 ## Speed and sleep timer
 
 - **Speed:** tap the speed plate. A show can have its own speed (see "Rules for each show").
+- **Transcript:** read what is said, or make a transcript of the whole episode or just the last few minutes.
 - **Sleep timer:** tap Sleep and choose minutes, or **End of episode**.
 
 ## Going back a little on resume

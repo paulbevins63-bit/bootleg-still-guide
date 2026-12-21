@@ -7,6 +7,8 @@ Whisper turns speech into text **on your phone**: nothing is sent anywhere. Open
 
 ![Whisper](images/whisper.png)
 
+> **Want a transcript of an episode?** The quickest way is the **Transcript** button in the player or on the episode's page. It uses Whisper for you. See "Chapters, transcripts and bookmarks". This page is for everything else Whisper can do.
+
 ## First time: the speech model
 
 Whisper needs a speech model, downloaded once:
