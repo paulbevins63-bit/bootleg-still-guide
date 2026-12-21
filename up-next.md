@@ -1,7 +1,7 @@
 ---
-title: "Up Next: your listening queue"
+title: "Up Next: what plays after this"
 ---
-# Up Next: your listening queue
+# Up Next: what plays after this
 
 ![Up Next](images/up-next.png)
 
@@ -9,13 +9,15 @@ Up Next is what plays after the current episode, in order. Home shows the next f
 
 ## Adding to Up Next
 
-- Tap the **add to Up Next** button on any episode.
-- The **Episodes** tab lists what your shows released in the last 31 days, newest first, to pick from.
-- On a show's page, **Queue unplayed** puts that show's unplayed episodes right after the one playing.
+- Tap **Add** under any episode.
+- The **Episodes** tab lists what your shows released in the last 31 days, newest first, to pick from, one at a time or several at once.
+- On a show's page, **Add all unplayed** puts that show's unplayed episodes right after the one playing.
 
 ## One for each playlist
 
-Each playlist has its own Up Next, in its own order and at its own place. The **Playlist** button under the title switches between them. See "Playlists: group your shows".
+Each playlist has its own Up Next, in its own order and at its own place. The **Playlist** button under the title switches between them. See "Playlists: group your shows", which also explains **Auto-fill**: a playlist that keeps itself filled.
+
+A playlist that isn't the one playing shows what **Plays first**. Press Play on any of it to change over.
 
 ## Arranging
 
@@ -28,7 +30,7 @@ Each playlist has its own Up Next, in its own order and at its own place. The **
 
 Each row is marked **downloaded**, **downloading**, **waiting** or **failed**. No mark means it isn't on the phone yet. **Download Up Next** under the time left fetches the rest, in order, and tells you the space it needs first.
 
-## Saved queues
+## Saved lists
 
 Save Up Next under a name and bring it back later, adding it to the end or replacing what's there. When Up Next is cleared or replaced, what was there is kept as **Previous Up Next**, so you can put it back.
 

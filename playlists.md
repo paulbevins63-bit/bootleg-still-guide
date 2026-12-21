@@ -16,7 +16,7 @@ Tap the **Playlist** button under the title of Home, Up Next, Episodes or Librar
 
 **Unfiltered** is every show together.
 
-> If something is playing when you switch, the other playlist's episode plays on from where you left it. If its Up Next is empty, playing stops.
+> Looking at another playlist doesn't change what's playing. It plays on until you press **Play** on something else; that playlist then takes over, and the other keeps its place.
 
 ## Making a playlist
 
@@ -25,6 +25,18 @@ Tap the **Playlist** button under the title of Home, Up Next, Episodes or Librar
 3. Tap **Save**.
 
 Shows you follow while a playlist is chosen join it by themselves. The button's menu can also rename or delete the playlist you're in. Deleting one keeps its shows and downloads.
+
+## Playlists that fill themselves
+
+A playlist keeps its own Up Next filled with the newest unplayed episodes of its shows: **20** to start with.
+
+- Each time you finish one, the next newest is added at the end.
+- The next 10 are downloaded. The rest wait, and download as they move up.
+- One you take out stays out.
+
+To change it, tap **Auto-fill** on Up Next, or in the **Playlist** button's menu. Choose from 10 to 50, or turn it off. **Settings → Podcasts → Auto-fill playlists** lists them all. Unfiltered is off until you turn it on.
+
+> Clearing a playlist's Up Next also turns its auto-fill off, or it would fill straight up again. **Undo** puts both back.
 
 ## Moving a show
 
@@ -39,6 +51,8 @@ An episode you add or download goes on its own show's playlist, whichever playli
 
 ## Episodes: the last 31 days
 
-The **Episodes** tab lists everything the chosen playlist's shows released in the last 31 days, newest first. Tap the **add** button to put one in Up Next, or hold a row to download it. After 31 days an episode drops off the list; find it on its show's own page, from Library.
+The **Episodes** tab lists everything the chosen playlist's shows released in the last 31 days, newest first. Each has **Download** and **Add** buttons, and **⋮** for more. After 31 days an episode drops off the list; find it on its show's own page, from Library.
+
+**Pick several** at the top gives each episode a tick box. Tick the ones you want, or **All**, then tap **Add to Up Next** or **Download**.
 
 ![The Episodes tab](images/episodes.png)

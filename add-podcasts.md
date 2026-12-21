@@ -12,9 +12,9 @@ Tap **+** at the top of Home or Library. **Add podcasts** lists every way in.
 Type a show's name. Results come from Apple's public podcast directory. The **Discover** tab searches the same way.
 
 - **Follow** beside a show follows it right there, and the button becomes a checkmark. Tap the checkmark to unfollow.
-- **The show's name** opens its information: what it's about and its episodes. Looking doesn't follow it. Tap **Subscribe** there to follow it, or **Unsubscribe** if you already do.
+- **The show's name** opens its information: what it's about and its episodes. Looking doesn't follow it. Tap **Follow** there to follow it, or **Unfollow** if you already do.
 
-> A show you follow while a playlist is chosen joins that playlist.
+A show you follow while a playlist is chosen joins that playlist. A message says where it went, with **Change** to put it somewhere else.
 
 ## Add by RSS address
 
@@ -30,11 +30,11 @@ Most podcast apps can export the shows you follow as an OPML file. Choose the fi
 
 To go the other way, Library's menu has **Export OPML file**, which saves your own list.
 
-## Import a playlist or queue from another app
+## Import Up Next from another app
 
-Bootleg Still can read your old app's playlist or Up Next straight off its screen:
+Bootleg Still can read your old app's queue or playlist straight off its screen:
 
-1. Choose **Import a playlist or queue**, then **Start screen scan**.
+1. Choose **Import Up Next**, then **Start screen scan**.
 2. Android asks to share the screen. Agree, then open your old app's list.
 3. Scroll slowly from the top to the bottom.
 4. Come back to Bootleg Still. Each row is matched to an episode for you to confirm.
@@ -48,4 +48,4 @@ A podcast link shared from a browser or another app (including Apple Podcasts li
 
 ## Unfollowing
 
-On a show's page, tap **Unsubscribe**. In search results, tap the checkmark beside the show; that one doesn't ask first. Either way, its downloads and history go with it.
+On a show's page, tap **Unfollow**. In search results, tap the checkmark beside the show. Either way a message appears with **Undo**, which brings the show back with its downloads, history and playlist. Once the message has gone, they go too.

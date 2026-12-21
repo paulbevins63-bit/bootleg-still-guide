@@ -9,7 +9,7 @@ The **Library** tab holds everything you follow and keep:
 
 - **Shows:** every show you follow. Hold one for its quick menu: its playlist, downloads, Wi-Fi and tags.
 - **Favourites** and **Bookmarks.**
-- **Smart playlists:** lists playlists that fill themselves from rules.
+- **Smart lists:** lists that fill themselves from rules.
 - **Downloads.**
 - **History:** what you've played, newest first, grouped by day.
 - **Statistics:** how long you've listened, by show and by week.
@@ -24,9 +24,9 @@ The **Playlist** button at the top narrows Library to one playlist's shows. See 
 
 Give a show any tags (hold it, then **Tags**), and Library can show one tag. With a playlist or tag chosen, **Settings for these shows** sets downloads and speed for all of them at once.
 
-## Smart playlists
+## Smart lists
 
-**Library → Smart playlists → New** builds a list from rules: words in the title, a playlist of shows, a tag, unplayed, downloaded, a length range, newest or oldest first. It updates itself. **Add to Up Next** queues what it holds.
+**Library → Smart lists → New** builds a list from rules: words in the title, a playlist of shows, a tag, unplayed, downloaded, a length range, newest or oldest first. It updates itself. **Add to Up Next** adds what it holds.
 
 ## Played and favourites
 

@@ -11,9 +11,13 @@ The brass dial at the top right of Home shows what's happening: a count while do
 
 ![The status gauge's sheet](images/gauge.png)
 
+## The Download button
+
+Every episode has a **Download** button. It shows how far along the download is, then becomes a checkmark: **On phone**. Tap the checkmark to remove the download. The **⋮** button beside it has everything else: play next, stream, mark as played, favourite.
+
 ## Wi-Fi or mobile data
 
-- **Settings → Podcasts → Download on Wi-Fi only** is on at first.
+- **Settings → Downloads → Download on Wi-Fi only** is on at first.
 - On mobile data, playing an episode that isn't downloaded asks: **Download now**, **Stream**, or **On Wi-Fi** (later).
 - **Hold a show** in Library to set its own choice: Wi-Fi only, or Wi-Fi or mobile data.
 
@@ -22,7 +26,7 @@ The brass dial at the top right of Home shows what's happening: a count while do
 - **Checking in the background:** every 1, 3, 6, 12 or 24 hours, or off, even with the app closed. Optionally only while charging.
 - **New episodes** can download for every show, or show by show.
 - **Keep episodes ready:** a show keeps its next few unplayed episodes on the phone.
-- **Up Next downloads ahead:** the next 10 in Up Next (or 3 to 50; set in Settings → Playback).
+- **Up Next downloads ahead:** the next 10 in Up Next (or 3 to 50; set in Settings → Playback). Each playlist's Up Next does the same.
 
 ## Space and cleanup
 
@@ -38,6 +42,6 @@ Everything downloaded or waiting (in the playlist you've chosen), with **Cancel 
 ## Keeping a copy
 
 - **Save a copy** (an episode's page) saves the file anywhere you choose.
-- **Copy each download to a folder** (Settings → Podcasts) copies every new download into a folder on the phone or a memory card.
+- **Copy each download to a folder** (Settings → Downloads) copies every new download into a folder on the phone or a memory card.
 
 > Google Drive's app doesn't let other apps choose its folders, so the automatic copy can't go to Drive. "Save a copy" can, one file at a time.

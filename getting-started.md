@@ -23,7 +23,7 @@ When you open Bootleg Still from its icon, the start screen greets you: a copper
 Five tabs run along the bottom:
 
 - **Home**: the player, your Up Next in brief, and the newest episodes from the shows you follow.
-- **Up Next**: everything queued to play, in order.
+- **Up Next**: everything waiting to play, in order.
 - **Episodes**: everything your shows released in the last 31 days.
 - **Discover**: search for new podcasts.
 - **Library**: your shows, playlists, favourites, bookmarks, downloads and history.

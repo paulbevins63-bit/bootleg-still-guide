@@ -5,7 +5,7 @@ title: Rules for each show
 
 Every show follows your general settings until you give it its own. On a show's page, tap the **tune** button.
 
-- **Order:** newest first, or oldest first for a series. **Queue unplayed** puts the unplayed episodes after the one playing, in that order.
+- **Order:** newest first, or oldest first for a series. **Add all unplayed** puts the unplayed episodes after the one playing, in that order.
 - **Downloads:** new episodes, **Keep episodes ready** (the next few unplayed), or never automatically.
 - **Connection:** Wi-Fi only, or Wi-Fi or mobile data.
 - **After an episode is played:** delete or keep its download.
