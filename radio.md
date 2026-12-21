@@ -3,30 +3,55 @@ title: Radio
 ---
 # Radio
 
-Open **Radio** from the shortcuts on Home.
+Open **Radio** from the **Home ▾** menu, or from the shortcuts on Home.
 
-![Radio, playing a saved station](images/radio.png)
+![Radio, with a station playing](images/radio.png)
 
-## Finding stations
+## Listening
 
-Open **+ Add station** and type a station's call letters (WHAS, KFI), its name, or a city. Bootleg Still searches the open Radio Browser directory first, then iHeartRadio and Online Radio Box, so local stations that are hard to find elsewhere usually turn up.
+- Tap a station's button and it plays. Tap the round window to pause or play.
+- **Previous** and **Next** go to the station before or after, in the order of your buttons. They always play, even if you had paused. The buttons on a headset, the lock screen and the car do the same.
+- The row of numbers runs up the dial, FM first and then AM. Going from 89.1 to 760 is one tap.
+- You can also turn the brass knob round the ring. The window shows each station as you pass it, and letting go plays it.
 
-Tap a result to play it, and save it to your **Saved stations**. Star the ones you want as favourites.
+## Scanning
 
-## Adding a station from its website
+Tap **Scan** to hear about eight seconds of each of your stations in turn. When you like one, tap **Stay here**.
 
-If search can't find a station, open **Add website** and paste the station's "Listen live" page. Bootleg Still looks for the stream on the page.
+To scan stations you don't have yet, scroll to the end of your buttons and tap **Scan new stations**. The first time, it asks for your state.
 
-## Favourites
+## Adding a station
 
-- Favourites come first, in the order you set. Drag to rearrange, rename or remove them.
-- **Previous** and **Next** in the player move between your favourites ("station surfing"), from the app, the lock screen, a headset or the car.
-- A station can have backup addresses. If one stops, the next takes over, and it reconnects by itself after a dropped connection.
+Tap **+ Add**. There is one box, and you can type any of these:
+
+- its number: **89.3** or **am 760**
+- its name or call letters: **WHAS**
+- a city: **Louisville**
+- a website or stream address
+
+Stations near you come first. Tap one to hear it, and tap **Save** to keep it. With the box empty, you see stations in your state.
+
+## Arranging your stations
+
+- **Move:** hold a station's button and drag it.
+- **Rename**, **Remove** or **Add to home screen:** tap the three dots on its button.
+- **More**, under the three dots, has the stream address and backup addresses. You only need it if a station keeps dropping.
 
 ## While it plays
 
-The player shows the song or show the station is sending, when it sends one. The sleep timer works as usual.
-
-> You can pin a favourite station to your phone's home screen: hold the station and choose **Add to home screen**.
+The player shows the song or show, when the station sends one. **Sleep** stops it after a time you choose. If the connection drops, it reconnects by itself.
 
 Radio streams live, so it needs a connection.
+
+## On Windows
+
+Radio works the same way in the Windows app: click where you'd tap.
+
+![Radio in the Windows app](images/windows-radio.png)
+
+These are the differences:
+
+- **Move** a station by dragging its button with the mouse. There is no need to hold it first.
+- The right mouse button opens the same menu as the three dots.
+- While it scans, **Stay here** is also in the player at the bottom of the window.
+- **Add to home screen** is only on the phone.
