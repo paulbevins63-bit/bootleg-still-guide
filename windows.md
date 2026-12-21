@@ -19,6 +19,10 @@ The Windows app opens on the same start screen as the phone: the copper still, w
 1. In the Windows app, choose **Sign in with Google Drive**.
 2. On your phone, set the daily backup to the shared file in Drive and turn on **Sync with my other devices** (see "Backup, restore and sync").
 
+## Transcripts on Windows
+
+While something plays, click **Transcript** beside the player's controls. It lists what there is to read, and makes a transcript of all of it, the last few minutes you heard, this chapter, or any part you choose. You can close that window and go on listening; a bar above the player tells you when it is ready. For an episode that isn't playing, use its ⋮ menu. See "Chapters, transcripts and bookmarks".
+
 ## Play on my PC
 
 Your phone can be the remote control for the Windows app, with the sound coming from the PC:
@@ -31,7 +35,7 @@ The phone's buttons then drive the PC. Closing the PC app hands playback back to
 
 ## On the keyboard
 
-The keyboard's media keys (play, pause, next, previous) control the Windows app.
+The keyboard's media keys (play, pause, next, previous) control the Windows app. They work whichever you used last: while that's Read Aloud, next and previous move about 15 seconds.
 
 ## Help on Windows
 

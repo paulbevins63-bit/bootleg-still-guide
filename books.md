@@ -13,7 +13,7 @@ Open **Books & documents** from the shortcuts on Home. This is your reading shel
 - **Save a web article:** paste its address. Bootleg Still keeps just the article, without menus and adverts.
 - **Scanned pages:** a scanned PDF or photos of pages are read on the phone, page by page.
 - **Find books** (Project Gutenberg): search over 78,000 free public-domain books, all on the phone once the catalogue is downloaded. Gutenberg's licence pages are left out.
-- **Shared from another app:** share a web page or some text to Bootleg Still.
+- **Shared from another app:** share a web page or some text to Bootleg Still and it's read aloud. To keep it on this shelf too, tap ⋮ in the reading player and choose **Save to Books & documents**.
 
 ## Reading
 

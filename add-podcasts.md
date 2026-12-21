@@ -44,7 +44,7 @@ Only the words on screen are read, on the phone. No pictures are kept. **Add scr
 
 ## Links from other apps
 
-A podcast link shared from a browser or another app (including Apple Podcasts links) opens in Bootleg Still, ready to follow.
+A podcast link shared from a browser or another app (including Apple Podcasts links) opens in Bootleg Still, ready to follow. An article shared the same way is read aloud instead (see "Read Aloud").
 
 ## Unfollowing
 

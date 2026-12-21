@@ -19,6 +19,8 @@ On the phone, tap **Transcript**. It is in three places:
 - On an episode's page (**Read the transcript**, or **Make a transcript**).
 - In an episode's ⋮ menu.
 
+The Windows app has the same button beside the player's controls, and in each episode's ⋮ menu.
+
 If the show publishes a transcript, or you have made one, it is listed under **Ready to read**. In a show's own transcript the words follow along as it plays; tap a line to jump there.
 
 ### Making one
@@ -29,9 +31,9 @@ If the show publishes a transcript, or you have made one, it is listed under **R
    - **This chapter,** when the show marks chapters.
    - **Choose from and to,** for any other part.
 2. Tap **Make transcript**. Each choice says about how long it takes: five minutes of sound takes about a minute.
-3. Carry on with something else. When it is ready, a notification opens it.
+3. Carry on with something else. When it is ready, a notification opens it (on Windows, a bar above the player with a **Read** button).
 
-The first time, the phone also downloads the speech model it needs (141 MB), once. The words are worked out on your phone by Whisper; nothing is sent anywhere. See "Whisper".
+The first time, this also downloads the speech model it needs (141 MB), once. The words are worked out on your own phone or PC by Whisper; nothing is sent anywhere. See "Whisper".
 
 ## Bookmarks
 
