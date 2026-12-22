@@ -54,4 +54,4 @@ Tap **Home ▾** at the top left for a list of Bootleg Still's other parts: **Re
 
 ## The mini-player
 
-When you leave the porthole on Home, a small player stays at the bottom of the screen. Tap it to open the full player; its button plays and pauses.
+When you leave the porthole on Home, a small player stays at the bottom of the screen; its button plays and pauses. Tap it, or slide it up, and the porthole comes up over the screen you're on. Slide it down, or press Back, and you're where you were. The **Player** plate under the porthole opens the full player.
