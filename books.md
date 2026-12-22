@@ -32,14 +32,24 @@ Type a title or an author and tap **Search**.
 
 1. **Project Gutenberg** is searched first: over 78,000 books. Download its catalogue once (about 21 MB) and searching it needs no connection.
 2. **Project Gutenberg Australia** is searched along with it. Its books include some whose copyright ended sooner in Australia, such as Orwell's *Nineteen eighty-four*.
-3. Under the results, **Look in more libraries** has a button for each of five more libraries. Each is searched only when you tap its button:
+3. Under the results, **Look in more libraries** has a button for each of seven more libraries. Each is searched only when you tap its button:
    - **Standard Ebooks**: carefully edited classics.
    - **Wikisource**: texts typed up by volunteers, including many translations.
    - **Faded Page**: books whose copyright has ended in Canada, including many from the 1900s. Search for a book's title or its author's name.
    - **Global Grey**: about 700 hand-made editions of classics, history, religion and folklore.
    - **Church Fathers (New Advent)**: the writings of the early Church Fathers in English, such as Augustine's *Confessions* or the *Didache*. Search for a work or a Father's name.
+   - **Sacred Texts**: sacred-texts.com's library of religious and spiritual classics from around the world, such as *The Imitation of Christ*. Search for words in a book's title.
+   - **Roy Glashan's Library**: thousands of free EPUBs: popular and adventure fiction, Roman authors in English, and some German authors. Its first search takes about half a minute while it reads the library's lists; after that, searching is quick for a month.
 
-Each result is listed under the library it comes from. Tap a book, then **Download book**: the whole book comes onto your shelf with its chapters, ready to **Read** or **Read aloud**. A Wikisource or Church Fathers book is gathered chapter by chapter, so a long one can take a minute.
+Each result is listed under the library it comes from. Tap a book, then **Download book**: the whole book comes onto your shelf with its chapters, ready to **Read** or **Read aloud**. A Wikisource, Church Fathers or Sacred Texts book is gathered chapter by chapter, so a long one can take a minute.
+
+### Browse a library's own website
+
+Below the libraries, **Browse a library's own website** opens a library's own pages: the Christian Classics Ethereal Library, the Internet Archive or Project Gutenberg, or **Another website…** of your choosing. Look around as in any web browser. When you tap a book's **EPUB** or **PDF** download (or a Word or text file), Bootleg Still catches it and puts the whole book on your shelf, then offers to **Read** it, **Read aloud** or **Keep browsing**.
+
+On the phone, **Back** goes to the website's previous page, and the **×** at the top closes it. On Windows the website opens in a window of its own; when a book arrives, **Read it now** opens it.
+
+![A library's own website inside Bootleg Still](images/library-browser.png)
 
 ![Find books](images/find-books.png)
 
