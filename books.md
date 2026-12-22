@@ -41,6 +41,8 @@ Type a title or an author and tap **Search**.
    - **Sacred Texts**: sacred-texts.com's library of religious and spiritual classics from around the world, such as *The Imitation of Christ*. Search for words in a book's title.
    - **Roy Glashan's Library**: thousands of free EPUBs: popular and adventure fiction, Roman authors in English, and some German authors. Its first search takes about half a minute while it reads the library's lists; after that, searching is quick for a month.
 
+The first search in some libraries takes a minute or two while Bootleg Still reads that library's list of books; after that, searching it is quick. A search or download keeps going if you leave the page: come back and its results, or the book on your shelf, will be there.
+
 Each result is listed under the library it comes from. Tap a book, then **Download book**: the whole book comes onto your shelf with its chapters, ready to **Read** or **Read aloud**. A Wikisource, Church Fathers or Sacred Texts book is gathered chapter by chapter, so a long one can take a minute.
 
 ### Browse a library's own website
