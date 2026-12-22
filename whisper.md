@@ -3,7 +3,7 @@ title: "Whisper: transcribe on the phone"
 ---
 # Whisper: transcribe on the phone
 
-Whisper turns speech into text **on your phone**: nothing is sent anywhere. Open it from the shortcuts on Home.
+Whisper turns speech into text **on your phone**: nothing is sent anywhere. Open it from its button on Home.
 
 ![Whisper](images/whisper.png)
 

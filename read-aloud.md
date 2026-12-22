@@ -5,7 +5,7 @@ title: Read Aloud
 
 Read Aloud reads text to you in your phone's own voice: web pages, books, documents, transcripts, or anything you paste. It works the way the podcast player does.
 
-Open it from **Home ▾** at the top left, or from its button on the start screen.
+Open it from its button on Home, or from **Podcasts ▾** at the top left of Podcasts.
 
 ![Read Aloud](images/read-aloud.png)
 

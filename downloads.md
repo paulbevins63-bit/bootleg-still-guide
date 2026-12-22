@@ -7,13 +7,13 @@ Bootleg Still plays from what's on the phone. Nothing streams unless you choose 
 
 ## The status gauge
 
-The brass dial at the top right of Home shows what's happening: a count while downloading, a swaying needle while checking shows, amber when waiting for Wi-Fi, red if something failed, and a green tick when all is well. Tap it for details, **Check shows now** and **Retry**.
+The brass dial at the top right of Podcasts shows what's happening: a count while downloading, a swaying needle while checking shows, amber when waiting for Wi-Fi, red if something failed, and a green tick when all is well. Tap it for details, **Check shows now** and **Retry**.
 
 ![The status gauge's sheet](images/gauge.png)
 
 ## The Download button
 
-Every episode has a **Download** button. It shows how far along the download is, then becomes a checkmark: **On phone**. Tap the checkmark to remove the download. The **⋮** button beside it has everything else: play next, stream, mark as played, favourite.
+Every episode has a **Download** button. It shows how far along the download is, then becomes a checkmark: **On phone**. Tap the checkmark to remove the download; **Undo** in the message brings it back for about 10 seconds. The **⋮** button beside it has everything else: play next, stream, mark as played, favourite.
 
 ## Wi-Fi or mobile data
 

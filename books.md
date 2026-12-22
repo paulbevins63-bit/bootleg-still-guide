@@ -3,7 +3,7 @@ title: Books and documents
 ---
 # Books and documents
 
-Open **Books & documents** from the shortcuts on Home. This is your reading shelf.
+Open **Books & documents** from its button on Home. This is your reading shelf.
 
 ![Books and documents](images/books.png)
 

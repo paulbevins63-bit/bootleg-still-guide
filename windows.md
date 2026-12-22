@@ -7,14 +7,15 @@ Bootleg Still also runs on Windows, with the same podcasts, Up Next, radio, audi
 
 Read Aloud and the reading shelf wear the same copper porthole as on the phone: the window plays or opens, the ring is your place, and the tiles do the same jobs.
 
-## The start screen
+## Home
 
-The Windows app opens on the same start screen as the phone: the copper still, with a button for each part. Its porthole shows what you were last listening to; click it, or **Continue**, to carry on.
+The Windows app opens on the same Home as the phone: the copper still, with a button for each part and a small line under each saying what it has going. Its porthole shows what you were last listening to; click it, or **Continue**, to carry on.
 
-![The start screen on Windows](images/windows-start.png)
+![Home on Windows](images/windows-start.png)
 
-- The **Start** button at the top of the window brings it back.
-- Untick **Show this when Bootleg Still opens** to go straight to your shows.
+- **Home**, at the top of the list on the left, brings it back from anywhere.
+- The mouse's back button, or **Alt+Left**, closes the full player and then goes to Home.
+- Choose **Open where I left off**, under the buttons, to open on the page you used last instead.
 
 ## Keeping it in step with your phone
 

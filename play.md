@@ -3,7 +3,7 @@ title: Play and control what's playing
 ---
 # Play and control what's playing
 
-## The porthole on Home
+## The porthole on Podcasts
 
 ![The porthole: ring, knob, Play box and skip tiles](images/home.png)
 
@@ -17,7 +17,7 @@ Under the porthole are the title (tap it for the full player), the time, and pla
 
 ![The full player](images/player.png)
 
-The full player wears the same copper porthole as Home, and works the same way.
+The full player wears the same copper porthole as Podcasts, and works the same way.
 
 - **Chapters are brass pins on the ring.** Tap a pin to go to that chapter.
 - **The position bar** under the title is for small moves. To move a little at a time in a long episode, drag along the bar, then slide your finger **up or down away from it**: the move slows to a half, a quarter, then an eighth ("Fine"). The chapter row under it steps between chapters.
@@ -34,7 +34,7 @@ Every time you jump within an episode (dragging, a chapter, the car's controls),
 
 ## Near the end
 
-If you drag or skip into the last 15 seconds, the player stops short and asks: **Finish episode**, or **Return to** where you were. An episode is never marked finished by accident.
+If you drag or skip into the last 15 seconds, the episode is finished there and then, just as if it had played to the end: Up Next moves on, playing if it was playing. A bar says **Finished** with the episode's name and an **Undo** button for 10 seconds. Undo puts the episode back where you were before the move, not finished, and plays it again if it was playing. Audiobook parts and music work the same way, on the phone and on Windows.
 
 ## Speed and sleep timer
 
@@ -46,7 +46,7 @@ If you drag or skip into the last 15 seconds, the player stops short and asks: *
 
 When you start again after a pause, the player goes back up to 10 seconds, so you don't miss the thread. Turn it off in **Settings → Playback**.
 
-> **Start this episode over?** If you come back to a paused episode, Home offers to start it again from the beginning for 15 seconds. Ignore it to carry on where you were.
+> **Start this episode over?** If you come back to a paused episode, Podcasts offers to start it again from the beginning for 15 seconds. Ignore it to carry on where you were.
 
 ## Downloads first
 

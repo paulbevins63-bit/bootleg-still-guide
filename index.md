@@ -27,3 +27,5 @@ Bootleg Still plays podcasts, audiobooks, music and live radio, reads books and 
 - [Settings, colours and the temperature log](settings.html)
 - [Troubleshooting and quick answers](troubleshooting.html)
 - [About Bootleg Still](about.html)
+- [Privacy policy](privacy.html)
+- [Licences](licences.html)

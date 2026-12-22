@@ -5,7 +5,7 @@ title: Troubleshooting and quick answers
 
 ## Play doesn't start
 
-The episode may still be downloading: the player says how far along it is. Check the status gauge on Home. If it's amber, it's waiting for Wi-Fi; choose **Download now** or **Stream**.
+The episode may still be downloading: the player says how far along it is. Check the status gauge on Podcasts. If it's amber, it's waiting for Wi-Fi; choose **Download now** or **Stream**.
 
 ## A show won't update
 

@@ -3,13 +3,13 @@ title: Find and follow podcasts
 ---
 # Find and follow podcasts
 
-Tap **+** at the top of Home or Library. **Add podcasts** lists every way in.
+Tap **+** at the top of Podcasts or Library. **Add podcasts** lists every way in.
 
 ![Add podcasts](images/add-podcasts.png)
 
 ## Search by name
 
-Type a show's name. Results come from Apple's public podcast directory. The **Discover** tab searches the same way.
+Type a show's name. Results come from Apple's public podcast directory. **Find podcasts**, on Home, searches the same way.
 
 - **Follow** beside a show follows it right there, and the button becomes a checkmark. Tap the checkmark to unfollow.
 - **The show's name** opens its information: what it's about and its episodes. Looking doesn't follow it. Tap **Follow** there to follow it, or **Unfollow** if you already do.

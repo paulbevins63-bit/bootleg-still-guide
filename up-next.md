@@ -5,7 +5,7 @@ title: "Up Next: what plays after this"
 
 ![Up Next](images/up-next.png)
 
-Up Next is what plays after the current episode, in order. Home shows the next few; the **Up Next** tab shows them all.
+Up Next is what plays after the current episode, in order. Podcasts shows the next few; the **Up Next** tab shows them all.
 
 ## Adding to Up Next
 

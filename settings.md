@@ -8,7 +8,7 @@ Tap the **gear** at the top right. Each subject has its own page. Not sure where
 ![Settings](images/settings.png)
 
 - **Colours & display:** larger text and buttons, and the colours: Linen, Original (charcoal and copper, from Still), Bluegrass, Midnight, High contrast for bright sun or tired eyes, or Match my wallpaper (Android 12 and later).
-- **Moving around:** the start screen when the app opens, and swiping between tabs.
+- **Moving around:** open on Home or where you left off, and swiping between tabs.
 - **Playback:** skip times (1 to 180 seconds), going back on resume, volume pause, Up Next buttons for left or right hands, downloading ahead, your car.
 - **Downloads:** Wi-Fi only, space for downloads, cleanup, copying downloads to a folder.
 - **Podcasts:** new episodes and alerts, auto-fill playlists, checking in the background.

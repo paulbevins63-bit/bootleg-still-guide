@@ -9,9 +9,9 @@ Put your shows into playlists, such as Fiction, News or Catholic, and see one gr
 
 ## Switching
 
-Tap the **Playlist** button under the title of Home, Up Next, Episodes or Library, and choose one. All four change together:
+Tap the **Playlist** button under the title of Podcasts, Up Next, Episodes or Library, and choose one. All four change together:
 
-- **Home**, **Episodes** and **Library** show only that playlist's shows.
+- **Podcasts**, **Episodes** and **Library** show only that playlist's shows.
 - **Up Next** becomes that playlist's own, in its own order and at its own place.
 
 **Unfiltered** is every show together.

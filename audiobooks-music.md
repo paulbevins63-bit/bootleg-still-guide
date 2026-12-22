@@ -3,7 +3,7 @@ title: Audiobooks and music
 ---
 # Audiobooks and music
 
-Open **Audiobooks & music** from the shortcuts on Home. It works like the podcast player, except that your own files are already on the phone, so there is nothing to download before playing.
+Open **Audiobooks & music** from its button on Home. It works like the podcast player, except that your own files are already on the phone, so there is nothing to download before playing.
 
 ![Audiobooks & music](images/audio.png)
 

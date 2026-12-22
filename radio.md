@@ -3,7 +3,7 @@ title: Radio
 ---
 # Radio
 
-Open **Radio** from the **Home ▾** menu, or from the shortcuts on Home.
+Open **Radio** from its button on Home, or from the **Podcasts ▾** menu.
 
 ![Radio, with a station playing](images/radio.png)
 

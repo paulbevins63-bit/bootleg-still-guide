@@ -19,6 +19,10 @@ Choose a file once (on Google Drive, or anywhere your phone can save) and Bootle
 
 Choose a backup file. Bootleg Still checks it, keeps a copy of what's on the phone now, and restarts with the backup in place. **Put back what was here before** undoes it.
 
+A restore never deletes downloaded audio. Episodes already downloaded on the phone stay downloaded, and **Put back what was here before** finds them again.
+
+If you choose the shared sync file, it holds a whole backup of each of your phones. Bootleg Still offers this phone's own first, and you can pick another phone's instead: on a new phone, that brings back everything from the old one.
+
 ## Sync with another phone or your PC
 
 Two phones, or a phone and the Windows app, can keep each other up to date through the same shared backup file:
@@ -28,6 +32,8 @@ Two phones, or a phone and the Windows app, can keep each other up to date throu
 
 What syncs: the shows you follow and unfollow, played marks, favourites, bookmarks, history, your place in each episode, stations, books and transcripts.
 
-What doesn't: downloads and Up Next stay each device's own.
+What doesn't: downloads and Up Next stay each device's own. They aren't lost, though: the shared file keeps a whole backup of each phone, with its Up Next, saved lists, settings and audiobooks.
 
-> A show you unfollow, or an episode you finish and delete, doesn't come back from the other device: the most recent change wins.
+> Something you remove on one device is removed on the others at their next sync, and doesn't come back: a show you unfollow, a station, a book, a text, a transcript, a bookmark or note, a smart list, a favourite or played mark you take off, or History you clear. If you add it again later, on any device, that later change wins.
+
+A new phone with nothing in it yet offers to restore your other phone's whole backup from the shared file first, when you choose that file.
