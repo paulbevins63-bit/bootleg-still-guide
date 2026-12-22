@@ -9,10 +9,20 @@ Open it from **Home ▾** at the top left, or from its button on the start scree
 
 ![Read Aloud](images/read-aloud.png)
 
+## The porthole
+
+The top of Read Aloud is the same copper porthole as the podcast player's:
+
+- **The window** shows what is being read. Tap it to play or pause. When nothing is playing, it shows what you were reading last, and a tap carries on from your place.
+- **The ring** is your place in this part. Drag the brass knob to move it, the way you'd scrub through an episode. While you drag, the window says how much would be behind you and how much is left.
+- **15 s**, the big tiles, go back or forward about 15 seconds.
+- **Previous** and **Next**, the small tiles, go to the part before or after. At the last part, **Next** goes on to Up Next.
+
+Under it are the title and how much is left, then four plates: **speed**, **Sleep**, **Parts** (the text's contents) and **Words**, which opens the words being read. Then comes the **Up Next** box, then your texts.
+
 ## Listen to something
 
 - **Tap a text** and it starts reading. If you were part-way through it, it carries on from there.
-- What you were reading last is at the top, under **Continue**.
 - Each text shows how long is left, such as "12 min left".
 - Each kind shows the few you're most likely to want. **See all** lists the rest, and the magnifying glass searches everything.
 
@@ -26,7 +36,7 @@ You can also select some words in another app and share those.
 
 ## Add something yourself
 
-Tap **+ Add** and choose:
+Tap **+** at the top right and choose:
 
 - **A file** on your phone: EPUB, PDF, Word or text.
 - **A web page:** type or paste its address.

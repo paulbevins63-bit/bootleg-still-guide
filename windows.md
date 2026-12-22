@@ -5,6 +5,8 @@ title: The Windows app and Play on my PC
 
 Bootleg Still also runs on Windows, with the same podcasts, Up Next, radio, audiobooks, reading shelf, Read Aloud and Whisper.
 
+Read Aloud and the reading shelf wear the same copper porthole as on the phone: the window plays or opens, the ring is your place, and the tiles do the same jobs.
+
 ## The start screen
 
 The Windows app opens on the same start screen as the phone: the copper still, with a button for each part. Its porthole shows what you were last listening to; click it, or **Continue**, to carry on.

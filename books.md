@@ -7,6 +7,17 @@ Open **Books & documents** from the shortcuts on Home. This is your reading shel
 
 ![Books and documents](images/books.png)
 
+## The porthole
+
+The top of the shelf is the same copper porthole as the podcast player's and the radio's, holding the book you are reading:
+
+- **The window** shows the book and its author. Tap it to open the book where you left off.
+- **The ring** shows how far through you are. A brass pin marks the start of each chapter. Drag the knob to a chapter and let go, and the book opens there.
+- **Listen**, the big tile on the left, reads the book aloud from your place. **Contents**, on the right, lists its chapters and searches it.
+- **Previous** and **Next**, the small tiles, put the book you read before, or the next one on your shelf, in the porthole.
+
+Under it are the title, how far you are, and three plates: **Import**, **Web article** and **Find books**. Then comes **Your reading shelf**. The magnifying glass at the top finds a book on your shelf, and **+** imports documents.
+
 ## Adding to the shelf
 
 - **Import documents:** EPUB, PDF, Word (DOCX), plain text or a saved web page.
