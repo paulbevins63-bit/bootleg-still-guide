@@ -29,4 +29,4 @@ Like a still, Bootleg Still takes in everything you'd want to hear and runs it i
 
 ## Thanks
 
-Bootleg Still stands on free work by others: whisper.cpp for speech recognition, Project Gutenberg and LibriVox for public-domain books, Radio Browser for its station directory, and Apple's public podcast directory for finding shows.
+Bootleg Still stands on free work by others: whisper.cpp for speech recognition, Project Gutenberg, Project Gutenberg Australia, Standard Ebooks, Wikisource and LibriVox for public-domain books, Radio Browser for its station directory, and Apple's public podcast directory for finding shows.
