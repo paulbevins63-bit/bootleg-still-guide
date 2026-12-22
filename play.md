@@ -17,7 +17,16 @@ Under the porthole are the title (tap it for the full player), the time, and pla
 
 ![The full player](images/player.png)
 
-The full player has the position bar, chapters and notes. To move a little at a time in a long episode, drag along the bar, then slide your finger **up or down away from it**: the move slows to a half, a quarter, then an eighth ("Fine").
+The full player wears the same copper porthole as Home, and works the same way.
+
+- **Chapters are brass pins on the ring.** Tap a pin to go to that chapter.
+- **The position bar** under the title is for small moves. To move a little at a time in a long episode, drag along the bar, then slide your finger **up or down away from it**: the move slows to a half, a quarter, then an eighth ("Fine"). The chapter row under it steps between chapters.
+- **The plates:** Speed, Sleep, Sound, Transcript, Chapters, Notes, Mark (bookmarks) and Up Next. **Chapters** and **Notes** open their list under the plates; tap them again to close it.
+- **At the top:** Play on (your PC), Cast, Car mode and Favourite.
+
+Slide it down, or press Back, to close it.
+
+**On Windows**, click the picture or the title in the player bar at the bottom. The same porthole opens, with its chapter pins, a position bar, and plates for speed, sleep, the transcript, chapters, notes and Up Next. **‹ Back** closes it.
 
 ## Return to
 
