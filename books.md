@@ -21,11 +21,18 @@ Type a title or an author and tap **Search**.
 
 1. **Project Gutenberg** is searched first: over 78,000 books. Download its catalogue once (about 21 MB) and searching it needs no connection.
 2. **Project Gutenberg Australia** is searched along with it. Its books include some whose copyright ended sooner in Australia, such as Orwell's *Nineteen eighty-four*.
-3. Under the results, **Look in more libraries** has a button for **Standard Ebooks** (carefully edited classics) and one for **Wikisource** (texts typed up by volunteers, including many translations). Each is searched only when you tap its button.
+3. Under the results, **Look in more libraries** has a button for each of five more libraries. Each is searched only when you tap its button:
+   - **Standard Ebooks**: carefully edited classics.
+   - **Wikisource**: texts typed up by volunteers, including many translations.
+   - **Faded Page**: books whose copyright has ended in Canada, including many from the 1900s. Search for a book's title or its author's name.
+   - **Global Grey**: about 700 hand-made editions of classics, history, religion and folklore.
+   - **Church Fathers (New Advent)**: the writings of the early Church Fathers in English, such as Augustine's *Confessions* or the *Didache*. Search for a work or a Father's name.
 
-Each result is listed under the library it comes from. Tap a book, then **Download book**: the whole book comes onto your shelf with its chapters, ready to **Read** or **Read aloud**. A Wikisource book is gathered chapter by chapter, so a long one can take a minute.
+Each result is listed under the library it comes from. Tap a book, then **Download book**: the whole book comes onto your shelf with its chapters, ready to **Read** or **Read aloud**. A Wikisource or Church Fathers book is gathered chapter by chapter, so a long one can take a minute.
 
 ![Find books](images/find-books.png)
+
+![Look in more libraries](images/find-books-libraries.png)
 
 ## Reading
 
