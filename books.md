@@ -47,7 +47,7 @@ Each result is listed under the library it comes from. Tap a book, then **Downlo
 
 ### Browse a library's own website
 
-Below the libraries, **Browse a library's own website** opens a library's own pages: the Christian Classics Ethereal Library, the Internet Archive or Project Gutenberg, or **Another website…** of your choosing. Look around as in any web browser. When you tap a book's **EPUB** or **PDF** download (or a Word or text file), Bootleg Still catches it and puts the whole book on your shelf, then offers to **Read** it, **Read aloud** or **Keep browsing**. On the phone, a download from a different website than the library you opened (where a link or an advert led) is asked about first: **Bring it** or **Cancel**.
+Below the libraries, **Browse a library's own website** opens a library's own pages: the Christian Classics Ethereal Library, the Internet Archive or Project Gutenberg, or **Another website…** of your choosing. Look around as in any web browser. When you tap a book's **EPUB** or **PDF** download (or a Word or text file), Bootleg Still catches it and puts the whole book on your shelf, then offers to **Read** it, **Read aloud** or **Keep browsing**. A download from a different website than the library you opened (where a link or an advert led, or where the library's site sends the download on to) is asked about first: **Bring it** or **Cancel**.
 
 On the phone, **Back** goes to the website's previous page, and the **×** at the top closes it. On Windows the website opens in a window of its own; when a book arrives, **Read it now** opens it.
 

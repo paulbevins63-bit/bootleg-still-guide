@@ -48,4 +48,4 @@ A podcast link shared from a browser or another app (including Apple Podcasts li
 
 ## Unfollowing
 
-On a show's page, tap **Unfollow**. In search results, tap the checkmark beside the show. Either way a message appears with **Undo**, which brings the show back with its downloads, history and playlist. Once the message has gone, they go too.
+On a show's page, tap **Unfollow**. In search results, tap the checkmark beside the show. Either way a message appears with **Undo**, which brings the show back with its downloads, history and playlist. Following the show again while the message shows does the same. Once the message has gone, they go too; closing the app while it shows counts as it going.

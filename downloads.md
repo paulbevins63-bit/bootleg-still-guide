@@ -40,7 +40,7 @@ Every episode has a **Download** button. It shows how far along the download is,
 
 Everything downloaded or waiting (in the playlist you've chosen). A waiting download says why: **Waits for Wi-Fi**, **Waits for a connection**, or **Waits for free space on the phone** (Android holds downloads back when the phone is nearly full; free some space and they start). A download cut off part-way goes back to waiting and carries on from where it got to. When two or more are waiting or failed, **Cancel N waiting or failed downloads** takes them all away; the one downloading carries on.
 
-**Settings** at the top has **Remove played downloads now**. It says how many it removed, with **Undo** for about 10 seconds. Favourites and bookmarked episodes stay if Settings keeps them, and so does anything in Up Next.
+**Settings** at the top has **Remove played downloads now**. It says how many it removed, with **Undo** for about 10 seconds. Favourites and bookmarked episodes stay if Settings keeps them, and so does anything still to play in Up Next (the episode playing included); the message says what was kept.
 
 ## Keeping a copy
 

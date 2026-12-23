@@ -85,5 +85,5 @@ Read Aloud works the same way in the Windows app: click where you'd tap. These a
 - **+ Add** takes a file, a web page or pasted text. There is no sharing from a browser.
 - The list has your texts, your books and documents, and your Whisper transcripts. Podcast transcripts aren't in it; an episode's **Transcript** button shows those on screen.
 - It uses Windows' own voices. In **Voice**, **Get more voices** opens Windows' speech settings. A voice added there shows in the list after you close and reopen the app.
-- With nothing open, **Voice**, **Sleep** and the speed are at the top of the Read Aloud page, so you can set them first. **Other speed…** under the speed sets any tenth, as the slider does on the phone.
+- With nothing open, **Voice**, **Sleep** and the speed are at the top of the Read Aloud page, so you can set them first. **Other speed…** under the speed has a slider for the speeds in between. Windows' voices can't tell every tenth apart, so it stops only at speeds that sound different.
 - The keyboard's media keys follow the bar, as a headset's buttons do on the phone.

@@ -59,17 +59,17 @@ The phone's buttons then drive the PC. Closing the PC app hands playback back to
 The player follows the phone's rules:
 
 - What was loaded when you closed the app is there again when you open it, paused at your place.
-- The speed you choose stays for the next episode, the next part of a book, and the next time you open the app.
+- **Speed** has a slider for any tenth from 0.5× to 3×, and the phone's own speeds below it. The speed you choose stays for the next episode, the next part of a book, and the next time you open the app.
 - Starting again after a pause goes back up to 10 seconds, as on the phone.
 - **Sleep** offers 5 to 90 minutes or **End of episode**, and the sound fades out over the last 30 seconds.
 - When Up Next runs out, the oldest downloaded episode you haven't played comes next.
 - If something won't play, the bar says so and offers **Try again**, which carries on from your place.
 
-Only one copy of the app runs at a time: opening it again brings the open window forward. When you close it while sync is on, the window says **Syncing before closing…** until your listening is in the shared file.
+Only one copy of the app runs at a time: opening it again brings the open window forward. When you close it while sync is on, the window says **Syncing before closing…** until your listening is in the shared file. It waits at most 30 seconds: if the connection is stuck, the app closes anyway and the sync is finished the next time you open it.
 
 ## On the keyboard
 
-The keyboard's media keys (play, pause, next, previous) control the Windows app while something is loaded in it; otherwise they are left for your other apps. They work whichever you used last: while that's Read Aloud, next and previous move about 15 seconds.
+The keyboard's media keys (play, pause, next, previous) control the Windows app once you have played something in it since it opened, while that is still loaded; until then they are left for your other apps. They work whichever you used last: while that's Read Aloud, next and previous move about 15 seconds.
 
 ## Help on Windows
 
@@ -77,4 +77,4 @@ The **Help** button at the top of the window opens this same guide, with every p
 
 ## Where its files are
 
-The Windows app keeps its library and downloads in your user folder, under **Bootleggers Still**.
+The Windows app keeps its library and downloads in your user folder, under **Bootleggers Still**. If the app can't start, it says so, and saves what went wrong there in **start-problem.txt**.
