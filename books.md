@@ -22,7 +22,7 @@ Under it are the title, how far you are, and three plates: **Import**, **Web art
 
 - **Import documents:** EPUB, PDF, Word (DOCX), plain text or a saved web page.
 - **Save a web article:** paste its address. Bootleg Still keeps just the article, without menus and adverts.
-- **Scanned pages:** a scanned PDF or photos of pages are read on the phone, page by page.
+- **Scanned pages:** a scanned PDF or photos of pages are read on the phone, page by page. Up to 400 pages of a scan are read; a longer one says so, and can be split into smaller files. Only the Latin alphabet (English, French, Spanish, German and the like) is read in scans: Greek, Cyrillic, Hebrew, Arabic and Asian scripts aren't.
 - **Find books:** free books whose copyright has ended. See below.
 - **Shared from another app:** share a web page or some text to Bootleg Still and it's read aloud. To keep it on this shelf too, tap ⋮ in the reading player and choose **Save to Books & documents**.
 
@@ -47,7 +47,7 @@ Each result is listed under the library it comes from. Tap a book, then **Downlo
 
 ### Browse a library's own website
 
-Below the libraries, **Browse a library's own website** opens a library's own pages: the Christian Classics Ethereal Library, the Internet Archive or Project Gutenberg, or **Another website…** of your choosing. Look around as in any web browser. When you tap a book's **EPUB** or **PDF** download (or a Word or text file), Bootleg Still catches it and puts the whole book on your shelf, then offers to **Read** it, **Read aloud** or **Keep browsing**.
+Below the libraries, **Browse a library's own website** opens a library's own pages: the Christian Classics Ethereal Library, the Internet Archive or Project Gutenberg, or **Another website…** of your choosing. Look around as in any web browser. When you tap a book's **EPUB** or **PDF** download (or a Word or text file), Bootleg Still catches it and puts the whole book on your shelf, then offers to **Read** it, **Read aloud** or **Keep browsing**. On the phone, a download from a different website than the library you opened (where a link or an advert led) is asked about first: **Bring it** or **Cancel**.
 
 On the phone, **Back** goes to the website's previous page, and the **×** at the top closes it. On Windows the website opens in a window of its own; when a book arrives, **Read it now** opens it.
 
@@ -59,7 +59,7 @@ On the phone, **Back** goes to the website's previous page, and the **×** at th
 
 ## Reading
 
-- The reader keeps your place in every book.
+- The reader keeps your place in every book, as you scroll and when you leave it.
 - **Contents** and **Search** find your way around.
 - **Bookmarks** and **highlights with notes:** hold a paragraph.
 - **Text size** and three themes: **Paper**, **Sepia** and **Night**.
@@ -68,5 +68,6 @@ On the phone, **Back** goes to the website's previous page, and the **×** at th
 
 - **Read aloud from here:** hold a paragraph and Read Aloud starts there.
 - The page follows the sentence being spoken, and carries on into the next chapter.
+- Removing a book from the shelf also takes it out of Read Aloud's **Up Next**, and stops it if it is being read.
 
 > Not yet supported: MOBI, AZW3, FB2, CBZ and ODT files, and pictures inside books.

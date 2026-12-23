@@ -62,7 +62,7 @@ After a pause of more than about ten seconds, it starts again one sentence earli
 
 ## What's next
 
-A book reads on from chapter to chapter. After that comes whatever is in Read Aloud's **Up Next**; the player shows what it will be. To add a text, tap ⋮ beside it in the list and choose **Add to Up Next**. It holds up to 50.
+A book reads on from chapter to chapter. After that comes whatever is in Read Aloud's **Up Next**; the player shows what it will be. To add a text, tap ⋮ beside it in the list and choose **Add to Up Next**. It holds up to 50. A book removed from the shelf in **Books** leaves Up Next too.
 
 ## Voices and speed
 
@@ -84,5 +84,6 @@ Read Aloud works the same way in the Windows app: click where you'd tap. These a
 - The words fill the page, and the buttons are in the bar along the bottom. **Contents** is at the top right.
 - **+ Add** takes a file, a web page or pasted text. There is no sharing from a browser.
 - The list has your texts, your books and documents, and your Whisper transcripts. Podcast transcripts aren't in it; an episode's **Transcript** button shows those on screen.
-- It uses Windows' own voices. In **Voice**, **Get more voices** opens Windows' speech settings.
+- It uses Windows' own voices. In **Voice**, **Get more voices** opens Windows' speech settings. A voice added there shows in the list after you close and reopen the app.
+- With nothing open, **Voice**, **Sleep** and the speed are at the top of the Read Aloud page, so you can set them first. **Other speed…** under the speed sets any tenth, as the slider does on the phone.
 - The keyboard's media keys follow the bar, as a headset's buttons do on the phone.

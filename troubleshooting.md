@@ -11,6 +11,14 @@ The episode may still be downloading: the player says how far along it is. Check
 
 Tap the status gauge, then **Check shows now**. If one show keeps failing, its server may be down; try again later. A show whose feed has moved needs its new address (see "Find and follow podcasts").
 
+## A download says it got a web page instead of the audio
+
+Wi-Fi in a hotel, café or train often shows a sign-in page first, and the download gets that page instead of the episode. Nothing is saved. Open any web page to sign in to the Wi-Fi, then tap **Retry** on the download; the others waiting carry on too.
+
+## A downloaded episode's file was deleted by another app
+
+If a cleaner app or a file manager removes a download's file, Bootleg Still notices on its next check of your shows, or when you play the episode, and downloads it again. A played episode is simply no longer listed as downloaded.
+
 ## Downloads don't happen in the background
 
 - Check **Settings → Podcasts → Checking in the background** isn't off, and whether it's set to Wi-Fi only or only while charging.

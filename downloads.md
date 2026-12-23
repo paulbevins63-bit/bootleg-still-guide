@@ -13,7 +13,7 @@ The brass dial at the top right of Podcasts shows what's happening: a count whil
 
 ## The Download button
 
-Every episode has a **Download** button. It shows how far along the download is, then becomes a checkmark: **On phone**. Tap the checkmark to remove the download; **Undo** in the message brings it back for about 10 seconds. The **⋮** button beside it has everything else: play next, stream, mark as played, favourite.
+Every episode has a **Download** button. It shows how far along the download is, then becomes a checkmark: **Downloaded**. Tap it, then **Remove download**, to remove it; **Undo** in the message brings it back for about 10 seconds. On an episode's page the button is **Remove download**. The **⋮** button beside it has everything else: play next, stream, mark as played, favourite.
 
 ## Wi-Fi or mobile data
 
@@ -25,7 +25,7 @@ Every episode has a **Download** button. It shows how far along the download is,
 
 - **Checking in the background:** every 1, 3, 6, 12 or 24 hours, or off, even with the app closed. Optionally only while charging.
 - **New episodes** can download for every show, or show by show.
-- **Keep episodes ready:** a show keeps its next few unplayed episodes on the phone.
+- **Keep the next few ready:** set a show's **Download new episodes** to **On**, and it keeps its next few unplayed episodes downloaded.
 - **Up Next downloads ahead:** the next 10 in Up Next (or 3 to 50; set in Settings → Playback). Each playlist's Up Next does the same.
 
 ## Space and cleanup
@@ -34,10 +34,13 @@ Every episode has a **Download** button. It shows how far along the download is,
 - **Cleanup:** keep at most so many downloads per show, or delete them so many days after downloading.
 - A finished episode keeps its file until two other episodes have started, in case you want it back.
 - What's playing, Up Next and a just-finished episode are never cleaned up.
+- A played episode you put back in Up Next to hear again keeps its file, even with delete after playing on.
 
 ## Library → Downloads
 
-Everything downloaded or waiting (in the playlist you've chosen), with **Cancel waiting** and **Clean up now**.
+Everything downloaded or waiting (in the playlist you've chosen). A waiting download says why: **Waits for Wi-Fi**, **Waits for a connection**, or **Waits for free space on the phone** (Android holds downloads back when the phone is nearly full; free some space and they start). A download cut off part-way goes back to waiting and carries on from where it got to. When two or more are waiting or failed, **Cancel N waiting or failed downloads** takes them all away; the one downloading carries on.
+
+**Settings** at the top has **Remove played downloads now**. It says how many it removed, with **Undo** for about 10 seconds. Favourites and bookmarked episodes stay if Settings keeps them, and so does anything in Up Next.
 
 ## Keeping a copy
 

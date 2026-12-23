@@ -31,8 +31,9 @@ Give a show any tags (hold it, then **Tags**), and Library can show one tag. Wit
 ## Played and favourites
 
 - Mark an episode played or unplayed from its menu. Marking by hand never deletes the file.
-- The heart on an episode makes it a favourite.
+- **Mark all as played**, in a show's **⋮** menu, marks every episode of the show at once. **Undo** in the message puts back the ones that were unplayed.
+- The star on an episode (on its page, in the player, or in a row's menu) makes it a favourite.
 
 ## New-episode alerts
 
-Turn on alerts for the shows you don't want to miss (a show's settings), and a notification tells you when a new episode arrives. New episodes can also go straight onto Up Next.
+Turn on alerts for the shows you don't want to miss (a show's settings), and a notification tells you when a new episode arrives. When several shows have new episodes at once, their alerts come together under one, with one sound. Unfollowing a show takes its alert away. New episodes can also go straight onto Up Next.

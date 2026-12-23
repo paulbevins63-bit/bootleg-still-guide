@@ -3,11 +3,13 @@ title: Rules for each show
 ---
 # Rules for each show
 
-Every show follows your general settings until you give it its own. On a show's page, tap the **tune** button.
+Every show follows your general settings until you give it its own. On a show's page, tap **Settings for this show** (the sliders button at the top right). Or hold the show in Library and choose **All settings for this show**.
+
+Each choice is saved as you tap it. A number is saved when you leave its box, tap **Done**, or close the sheet. **Use general settings** puts the show back on the general settings at once, with **Undo** in the message.
 
 - **Order:** newest first, or oldest first for a series. **Add all unplayed** puts the unplayed episodes after the one playing, in that order.
-- **Downloads:** new episodes, **Keep episodes ready** (the next few unplayed), or never automatically.
-- **Connection:** Wi-Fi only, or Wi-Fi or mobile data.
+- **Download new episodes:** like other shows, **On** (the next few unplayed stay downloaded; choose how many), or **Off**.
+- **Download over:** Wi-Fi only, or Wi-Fi or mobile data.
 - **After an episode is played:** delete or keep its download.
 - **Cleanup:** keep at most so many downloads, or delete them after so many days.
 - **Speed:** this show's own playing speed.

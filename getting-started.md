@@ -52,7 +52,7 @@ At the top right of each tab:
 3. Tap **Follow** beside the show.
 4. Its newest episodes appear on Podcasts. Tap **Play** on one: it downloads, then plays.
 
-> Already use another podcast app? Export your subscription list from it (an OPML file) and choose **Import your subscription list** under Add podcasts. See "Find and follow podcasts".
+> Already use another podcast app? Export your subscription list from it (an OPML file) and choose **Import your list of shows** under Add podcasts. See "Find and follow podcasts".
 
 ## The rest of Bootleg Still
 

@@ -21,21 +21,24 @@ A playlist that isn't the one playing shows what **Plays first**. Press Play on 
 
 ## Arranging
 
+- Tap an episode to open its page. Tap an audiobook, a track or a station to play it.
 - Each row has **Remove**, **Up**, **Down** and a drag handle.
-- **Hold a row** for Play now, Jump up 10, Move to top and Move to bottom.
+- **Hold a row** (on the phone) for Play now, Jump up 10, Move to top and Move to bottom.
 - **Select** picks several rows to move or remove together.
 - Every removal can be undone from the message that appears.
+- **Just finished**, above what is playing, is the episode that finished last. Tap it to play it again from the start.
+- **Find** narrows the list. It closes by itself when only one episode is left.
 
 ## What's on the phone
 
-Each row is marked **downloaded**, **downloading**, **waiting** or **failed**. No mark means it isn't on the phone yet. **Download Up Next** under the time left fetches the rest, in order, and tells you the space it needs first.
+Each row is marked **downloaded**, **downloading**, **waiting** or **failed**. No mark means it isn't on the phone yet. The button under the time left says how many are downloaded ("3 of 12 downloaded", or "All downloaded"). Tap it to fetch the rest, in order; it tells you the space they need first.
 
 ## Saved lists
 
-Save Up Next under a name and bring it back later, adding it to the end or replacing what's there. When Up Next is cleared or replaced, what was there is kept as **Previous Up Next**, so you can put it back.
+Save Up Next under a name and bring it back later, adding it to the end or replacing what's there. Saving under a name you have used before asks first, because the old list can't be brought back. When Up Next is cleared or replaced, what was there is kept as **Previous Up Next**, so you can put it back.
 
 ## After Up Next
 
 When the last item finishes, Bootleg Still carries on with your **oldest downloaded episode you haven't heard** (from the same playlist, if you're in one). They're listed under "After Up Next", with a switch to turn this off.
 
-> The top of Up Next shows the listening time left at your current speed, and when you'll be done.
+> The top of Up Next shows the listening time left at your current speed, and when you'll be done. A radio station never ends, so no time left shows for one.

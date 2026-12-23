@@ -58,7 +58,7 @@ Backups are yours and go only where you put them.
 - **On Windows,** **Sign in with Google Drive** asks Google for its narrowest Drive permission (drive.file): the app can see and change only the files it made itself, which is the one sync file, *Bootleggers Still sync.zip*. It also reads your Google email address, to show which account is signed in. Signing out tells Google to withdraw the permission. You can use a folder that Google Drive for desktop, or any cloud app, keeps in step instead.
 - **The backup file** holds your shows, places, Up Next, settings, stations, shelf and transcripts. A sync file shared between devices holds a backup of each of them. Downloaded audio isn't in it, and neither are private-feed passwords.
 - Bootleg Still uses what it gets from Google's APIs only to read and write that one file, and follows the Google API Services User Data Policy, including its Limited Use requirements.
-- **Android's own backup:** if it is turned on, Android may also copy the app's data to your Google account, as it does for most apps. That is between you and Google, and you can turn it off in Android's settings.
+- **Android's own backup:** switched off for this app. Android doesn't copy the app's data to your Google account, or to a new phone when you move. Your backup is the file you choose in Settings → Backup.
 
 ## Notifications
 
@@ -81,4 +81,4 @@ Because we hold nothing, there's nothing to ask us to delete. To remove it all y
 
 If this policy changes, the new one will be here, with its date.
 
-Questions: **[Paul: contact email here]**
+Questions: paul.bevins.63@gmail.com

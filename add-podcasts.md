@@ -22,13 +22,13 @@ Paste the show's feed address. A show's **website** works too: Bootleg Still fin
 
 Private feeds (from Patreon, Supercast and the like) can need a user name and password. They're kept encrypted on the phone and only ever sent to that show's own server.
 
-## Import your subscription list (OPML)
+## Import your list of shows (OPML)
 
 Most podcast apps can export the shows you follow as an OPML file. Choose the file and Bootleg Still shows how many shows it lists, how many are new and how many you already follow. Nothing changes until you tap **Import**.
 
 > The same show at two addresses is followed only once.
 
-To go the other way, Library's menu has **Export OPML file**, which saves your own list.
+To go the other way, Library's menu has **Save your list of shows (OPML)**, which saves your own list as a file.
 
 ## Import Up Next from another app
 

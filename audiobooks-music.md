@@ -23,6 +23,8 @@ Under it are the parts' place and time left, and three plates: **Add files**, **
 
 Choose **Add files** or **Add folder**. Files added while **Music** is showing are music; otherwise they are audiobooks. The files stay where they are; Bootleg Still reads their titles, authors, albums, lengths and covers. A folder of numbered parts becomes one book, in the right order, and **Make a book from files** groups loose files into one.
 
+For more than a few hundred files, use **Add folder**. Android lets the app keep only so many single files, and quietly forgets the oldest after that, so they stop playing after a restart. A folder counts as one, however many files are in it, so the app asks for a folder instead when single files would pass that limit.
+
 ## Free audiobooks from LibriVox
 
 **LibriVox** searches thousands of free public-domain audiobooks read by volunteers. As with podcasts, you download a book before listening: search by title or author, open a book, hear any part first if you like, then download the whole book or the parts you choose. Parts download one at a time and pick up where they left off if the connection drops. A downloaded book joins your **Audiobooks**, ready to play from the porthole.
@@ -41,3 +43,5 @@ Make your own music playlists from **Playlists**: add songs, reorder them, and p
 ## On Windows
 
 The Windows app's **Audiobooks & music** has the same porthole, plates and lists. **Add audiobooks** and **Add music** each take a folder on the PC, and **LibriVox** downloads books to the PC.
+
+On an album's page, **Play** starts at track 1 and **Shuffle** plays it shuffled; a book's **Play** carries on where you were. Click any track to play it. Removing a track or a whole book asks first; a LibriVox book's downloaded files are deleted from the PC with it, while your own files always stay where they are.
