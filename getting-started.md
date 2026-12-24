@@ -17,6 +17,16 @@ When you open Bootleg Still from its icon, Home greets you: a copper still stand
 - **Back** always brings you to Home in the end. A part you opened from Home goes straight back to it. Back on Home leaves the app.
 - Rather open where you left off? Choose **Open where I left off** in **Settings → Moving around**.
 
+## The free trial
+
+On the phone, everything in Bootleg Still is free to use for 30 days. The small line under the name on Home says how many days are left. Tap it to see what unlocking costs.
+
+- **After 30 days,** one payment through Google Play unlocks the app for good. It isn't a subscription.
+- **If you don't pay,** nothing you have is lost. You can still look through your library, read your books, and back everything up. Playing, reading aloud and transcribing wait until you unlock it. If something is playing when the trial ends, it isn't cut off.
+- **New phone, or installed again?** The unlock belongs to your Google account, so it comes back by itself. If it doesn't, tap the line on Home, then **I've already paid**, and check that the Play Store is signed in to the account you paid with.
+
+The Windows app has no trial and nothing to unlock.
+
 ## The tour
 
 The first time you open Bootleg Still, three short cards show you around: Home, the porthole, and the Home button. Tap **Next** to go on, **Skip** to leave at any time, or **Start listening** on the last card. It shows only once, and restoring a backup doesn't bring it back. To see it again, go to **Settings → Moving around → Show the tour again**. On Windows, it's **Show the tour again** on Home.

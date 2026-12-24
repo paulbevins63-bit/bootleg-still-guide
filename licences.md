@@ -25,7 +25,7 @@ Bootleg Still is built on free and open-source software, and on the work of the 
 - **PdfBox-Android**, for reading PDFs. Copyright The Apache Software Foundation, and Tom Roush. Apache Licence 2.0. Its notice is below.
 - **Bouncy Castle**, which PdfBox-Android uses for protected PDFs. Copyright (c) 2000-2022 The Legion of the Bouncy Castle Inc. Bouncy Castle Licence (MIT style).
 
-Two pieces of Google software in the phone app aren't open source, and are used under Google's own terms: **ML Kit text recognition** (the ML Kit Terms of Service) and **Google Play services** for Cast (the Android Software Development Kit Licence). The privacy policy says what they send to Google.
+Three pieces of Google software in the phone app aren't open source, and are used under Google's own terms: **ML Kit text recognition** (the ML Kit Terms of Service), **Google Play services** for Cast, and the **Google Play Billing Library** for unlocking the app (both under the Android Software Development Kit Licence). The privacy policy says what they send to Google.
 
 ## The Windows app
 

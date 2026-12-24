@@ -3,7 +3,7 @@ title: Privacy policy
 ---
 # Privacy policy
 
-*Bootleg Still, for Android phones and for Windows. Last changed 22 December 2026.*
+*Bootleg Still, for Android phones and for Windows. Last changed 24 December 2026.*
 
 Bootleg Still is a Kentucky Bootleggers app, built **Offline by Design**. There's no account to make, no server of ours, no advertising and nothing of ours reporting back on you. What you keep in it stays on your phone or PC, unless you choose to put a backup somewhere.
 
@@ -11,21 +11,25 @@ Bootleg Still is a Kentucky Bootleggers app, built **Offline by Design**. There'
 
 Nothing. Kentucky Bootleggers runs no server, so there is nowhere for your shows, books, recordings, transcripts or settings to be sent to us, and the app never tries. There's no sign-up, and we've put in no analytics, no crash reporting and no advertising of our own.
 
-## Two Google parts in the phone app
+## Google's parts in the phone app
 
-Two pieces of Google's own software are built into the Android app. Google says each one sends Google a little information about how that piece itself is working. We never see it.
+Three pieces of Google's own software are built into the Android app. Google says each one sends Google a little information about how that piece itself is working. We never see it.
 
 - **Google's text recognition (ML Kit)** reads the words in a picture: a scanned PDF or a photo of a page on your shelf, and the screens or screenshots of another app's playlist when you import one. The reading is done on the phone; the pictures and the words never leave it. Google says ML Kit sends it details such as the phone's make and model, its Android version, the app's name and version, how long the reading took, picture sizes, errors, and a number for this install that isn't meant to identify you or your phone.
 - **Google Cast** sends an episode to a Chromecast or Cast speaker. It starts only when you open the full player. Google says it logs finding Cast devices, starting and ending a cast, and details of the phone and the app.
 
-Google says this is sent encrypted, used to keep those parts working, and not shared with anyone else. The Windows app has neither part.
+Google says what those two send is encrypted, used to keep those parts working, and not shared with anyone else.
+
+- **Google Play's payments** show the price and take the one payment that unlocks the app after its free trial. You pay Google, on Google's own screen, so your card and payment details never reach us or the app. The app asks Google Play one thing, whether your account has bought the unlock, and keeps the answer on the phone. Google keeps its own record of the purchase, may note how its payment part is working, and shows us the orders the app has had. We use those only to answer questions about a payment or to refund one.
+
+The Windows app has none of these parts.
 
 ## What's kept on your phone or PC
 
 - The shows you follow, their episodes, your downloads, your place in each, Up Next, playlists, history, bookmarks and favourites.
 - Audiobooks and music you bring in, your radio stations, the books and documents on your shelf, and Read Aloud's places.
 - Whisper's memos, its transcripts, and the speech models you download.
-- Your settings, and on the phone the temperature log.
+- Your settings, and on the phone the temperature log, the day your free trial began, and whether the app is unlocked. (Those last two aren't put in backups.)
 - Usernames and passwords for private feeds, locked with a key that never leaves the phone. They aren't put in backups.
 
 On Windows, all of it is in the **Bootleggers Still** folder in your user folder.
@@ -44,8 +48,8 @@ The app goes online only to fetch what you ask for, straight from where it lives
 
 - **Podcasts:** each show's feed, episodes, artwork, chapters and transcripts, from the show's own publisher. A feed that needs a password gets it, over https only, and no other server does.
 - **Finding shows:** the words you search for go to Apple's public podcast directory. No account, nothing else.
-- **Radio:** the Radio Browser station directory; for a station it doesn't have, iHeartRadio's station list and Online Radio Box; then the station's own stream and logo.
-- **Books:** Project Gutenberg, Project Gutenberg Australia, Standard Ebooks, Wikisource, Faded Page, Global Grey, New Advent, sacred-texts.com, Roy Glashan's Library, LibriVox and the Internet Archive. The library browser shows the websites of the Christian Classics Ethereal Library, the Internet Archive and Project Gutenberg, which may keep their own cookies, as any website does. A web page you choose to read comes from its own site.
+- **Radio:** the Radio Browser station directory, then the station's own stream and logo.
+- **Books:** the words you search for go to Standard Ebooks and Wikisource, and a book you download comes from there. Project Gutenberg's list of books is downloaded once and searched on your device. Audiobooks come from LibriVox, whose recordings are kept at the Internet Archive. Other libraries' links open in your own web browser. A website you type in yourself opens inside Bootleg Still, and may keep its own cookies, as any website does. A web page you choose to read comes from its own site.
 - **Whisper's speech models:** downloaded once, when you choose one, from Hugging Face.
 - **Read Aloud** speaks with your phone's own voices. Some voice engines (Google's, for one) use the internet for some voices; that is the engine's choice, set in Android's settings.
 - **Cast** and **Play on my PC** talk only to devices on your own home network. A PC takes orders only from a phone that typed the code the PC showed.

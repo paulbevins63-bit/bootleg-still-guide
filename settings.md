@@ -7,6 +7,7 @@ Tap the **gear** at the top right. Each subject has its own page. Not sure where
 
 ![Settings](images/settings.png)
 
+- **Free trial & unlocking:** (the phone app) how many days are left, paying once to keep it, and bringing back a purchase. See "The free trial" in Getting started.
 - **Colours & display:** larger text and buttons, and the colours: Linen, Original (charcoal and copper, from Still), Bluegrass, Midnight, High contrast for bright sun or tired eyes, or Match my wallpaper (Android 12 and later).
 - **Moving around:** open on Home or where you left off, and swiping between tabs.
 - **Playback:** skip times (1 to 180 seconds), going back on resume, volume pause, Up Next buttons for left or right hands, downloading ahead, your car.

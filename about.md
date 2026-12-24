@@ -29,7 +29,7 @@ Like a still, Bootleg Still takes in everything you'd want to hear and runs it i
 
 ## Thanks
 
-Bootleg Still stands on free work by others: whisper.cpp for speech recognition, Project Gutenberg, Project Gutenberg Australia, Standard Ebooks, Wikisource, Faded Page, Global Grey, New Advent, sacred-texts.com, Roy Glashan's Library, the Christian Classics Ethereal Library, the Internet Archive and LibriVox for public-domain books, Radio Browser for its station directory, and Apple's public podcast directory for finding shows.
+Bootleg Still stands on free work by others: whisper.cpp for speech recognition, Standard Ebooks, Wikisource and LibriVox for public-domain books, Project Gutenberg for its list of books, Radio Browser for its station directory, and Apple's public podcast directory for finding shows.
 
 ## Privacy and licences
 
