@@ -3,7 +3,7 @@ title: About Bootleg Still
 ---
 # About Bootleg Still
 
-![The Bootleg Still icon: a copper porthole with a pot still inside](images/icon.png)
+![The Bootleg Still icon: a copper still on cream](images/icon.png)
 
 Bootleg Still is a **Kentucky Bootleggers** app.
 

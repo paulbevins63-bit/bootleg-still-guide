@@ -37,7 +37,7 @@ Bootleg Still can read your old app's queue or playlist straight off its screen:
 1. Choose **Import Up Next**, then **Start screen scan**.
 2. Android asks to share the screen. Agree, then open your old app's list.
 3. Scroll slowly from the top to the bottom.
-4. Come back to Bootleg Still. Each row is matched to an episode for you to confirm.
+4. Tap **Stop and review** in the notification, or come back to Bootleg Still and tap it there. Each row is matched to an episode for you to confirm.
 5. Add the confirmed episodes to Up Next, or replace it.
 
 Only the words on screen are read, on the phone. No pictures are kept. **Add screenshots** works too.

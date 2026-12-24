@@ -7,12 +7,13 @@ Bootleg Still plays podcasts, audiobooks, music and live radio, reads books and 
 
 ## Home
 
-When you open Bootleg Still from its icon, Home greets you: a copper still with a button for every part of the app. Under each button, a small line says what it has going, such as the book you're listening to, how many new episodes there are, or what Whisper is working on. Tap one to go straight there.
+When you open Bootleg Still from its icon, Home greets you: a copper still standing over twelve boxes, one for every part of the app. In a box, a small line says what it has going, such as the book you're listening to, how many new episodes there are, or what Whisper is working on. Tap one to go straight there.
 
 ![Home](images/start.png)
 
-- **The porthole** in the still shows what you were last listening to. Tap it, or **Continue**, to carry on.
-- **Home** is the first button on the bar along the bottom, on every screen, Radio and Books included.
+- **The porthole** in the still is the play button. Tap it to play or pause what you were last listening to. The glass is clear while nothing plays, and fills with bubbling gold while something does.
+- **The brass plate** under the still names what you were last listening to and how much is left. Tap it to open the player.
+- **Home** is the first button on the bar along the bottom of every other screen, Radio and Books included. Home itself has no bar: everything on it is already in the boxes.
 - **Back** always brings you to Home in the end. A part you opened from Home goes straight back to it. Back on Home leaves the app.
 - Rather open where you left off? Choose **Open where I left off** in **Settings → Moving around**.
 
@@ -22,7 +23,7 @@ The first time you open Bootleg Still, three short cards show you around: Home, 
 
 ## Finding your way around
 
-Five buttons run along the bottom:
+On every screen but Home, five buttons run along the bottom:
 
 - **Home**: every part of the app, and what each has going.
 - **Episodes**: everything your shows released in the last 31 days.
@@ -56,13 +57,13 @@ At the top right of each tab:
 
 ## The rest of Bootleg Still
 
-Home has a button for each of Bootleg Still's other parts: **Read Aloud**, **Radio**, **Audiobooks & music**, **Books & documents** and **Whisper**. On Podcasts, **Podcasts ▾** at the top left lists them too, and the same shortcuts are further down the page. Choose one to go straight there; Back brings you to Home. Each part has its own page in this guide.
+Home has a box for each of Bootleg Still's other parts: **Read Aloud**, **Radio**, **Audiobooks & music**, **Books & documents** and **Whisper**. On Podcasts, **Podcasts ▾** at the top left lists them too, and the same shortcuts are further down the page. Choose one to go straight there; Back brings you to Home. Each part has its own page in this guide.
 
 ## I want to…
 
-Not sure where something is? Tap **I want to…** under the title of any screen (beside **Switch playlist** on the podcast screens) and pick what you'd like to do: find and follow a podcast, play an episode, save episodes to play offline, add something to Up Next, make a playlist, set a sleep timer, change the speed, add audiobooks from a folder, listen to a radio station, have a book read aloud, turn an episode into text, or back up your library.
+Not sure where something is? Tap **I want to…**, on the arm of the still on Home and under the title of every other screen (beside **Switch playlist** on the podcast screens), and pick what you'd like to do: find and follow a podcast, play an episode, save episodes to play offline, add something to Up Next, make a playlist, set a sleep timer, change the speed, add audiobooks from a folder, listen to a radio station, have a book read aloud, turn an episode into text, or back up your library.
 
-Bootleg Still takes you to the right screen, dims everything else, and lights the one button to tap with a copper ring and a short sentence. Tap it, and the next step lights. **Stop** ends it at any time, and the last step says **Done**. On Windows, **I want to…** is along the top, beside **Help**.
+Bootleg Still takes you to the right screen, dims everything else, and lights the one button to tap with a copper ring and a short sentence. Tap it, and the next step lights. **Stop** ends it at any time, and the last step says **Done**. On Windows, **I want to…** is on the still's arm on Home, and along the top beside **Help** everywhere else.
 
 ## Changed your mind? Undo
 

@@ -9,7 +9,7 @@ Read Aloud and the reading shelf wear the same copper porthole as on the phone: 
 
 ## Home
 
-The Windows app opens on the same Home as the phone: the copper still, with a button for each part and a small line under each saying what it has going. Its porthole shows what you were last listening to; click it, or **Continue**, to carry on.
+The Windows app opens on the same Home as the phone: the copper still, standing over a box for each part, with a small line in each saying what it has going. Click the still's porthole to play or pause what you were last listening to, or the brass plate under it to open the player.
 
 ![Home on Windows](images/windows-start.png)
 
