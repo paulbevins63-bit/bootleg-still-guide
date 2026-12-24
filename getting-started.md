@@ -34,7 +34,7 @@ Five buttons run along the bottom:
 
 To find new podcasts, tap **Find podcasts** on Home, or **+ → Search by name** in Podcasts or Library.
 
-Under the title of Podcasts, Up Next, Episodes and Library, the **Playlist** button switches between your playlists of shows, such as Fiction or News. See "Playlists: group your shows".
+Under the title of Podcasts, Up Next, Episodes and Library, the playlist you're in is named, and **Switch playlist** changes between your playlists of shows, such as Fiction or News. See "Playlists: group your shows".
 
 You can also swipe left or right between Episodes, Podcasts, Up Next and Library. Turn that off in **Settings** if it gets in your way.
 
@@ -60,7 +60,7 @@ Home has a button for each of Bootleg Still's other parts: **Read Aloud**, **Rad
 
 ## I want to…
 
-Not sure where something is? Tap **I want to…** under the title of any screen (beside **Playlist** on the podcast screens) and pick what you'd like to do: find and follow a podcast, play an episode, save episodes to play offline, add something to Up Next, make a playlist, set a sleep timer, change the speed, add audiobooks from a folder, listen to a radio station, have a book read aloud, turn an episode into text, or back up your library.
+Not sure where something is? Tap **I want to…** under the title of any screen (beside **Switch playlist** on the podcast screens) and pick what you'd like to do: find and follow a podcast, play an episode, save episodes to play offline, add something to Up Next, make a playlist, set a sleep timer, change the speed, add audiobooks from a folder, listen to a radio station, have a book read aloud, turn an episode into text, or back up your library.
 
 Bootleg Still takes you to the right screen, dims everything else, and lights the one button to tap with a copper ring and a short sentence. Tap it, and the next step lights. **Stop** ends it at any time, and the last step says **Done**. On Windows, **I want to…** is along the top, beside **Help**.
 

@@ -21,7 +21,10 @@ The Windows app opens on the same Home as the phone: the copper still, with a bu
 
 - **Find podcasts**, in the list on the left, searches for shows by name. Or paste a show's feed address or its website and click **Add by address**. **Import a list** brings in your list of shows (an OPML file) from another app.
 - To stop following a show, open it and click **Unfollow**. It goes at once, with **Undo** at the bottom for a few seconds; your phones drop it too when they next sync.
-- An episode's **⋮** menu marks it played or unplayed.
+- **Unplayed**, **Played**, **Skipped** and **All** above the episodes choose which you see; a show's page has **Downloaded** too.
+- An episode's **⋮** menu marks it played or unplayed. **Not interested** moves it to **Skipped**, out of Up Next and your downloads; **Bring back** returns it.
+- **Skip long episodes**, at the top of a show's page, sends its longer episodes to Skipped by themselves.
+- In Up Next, **⋮** also has **Jump up 10**, **Jump down 10**, **Move to top** and **Move to bottom**.
 
 ## Keeping it in step with your phone
 

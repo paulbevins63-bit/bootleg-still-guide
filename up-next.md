@@ -15,7 +15,7 @@ Up Next is what plays after the current episode, in order. Podcasts shows the ne
 
 ## One for each playlist
 
-Each playlist has its own Up Next, in its own order and at its own place. The **Playlist** button under the title switches between them. See "Playlists: group your shows", which also explains **Auto-fill**: a playlist that keeps itself filled.
+Each playlist has its own Up Next, in its own order and at its own place. Its name is under the title, so you can see which one you're in; **Switch playlist** changes it. See "Playlists: group your shows", which also explains **Auto-fill**: a playlist that keeps itself filled.
 
 A playlist that isn't the one playing shows what **Plays first**. Press Play on any of it to change over.
 
@@ -23,7 +23,7 @@ A playlist that isn't the one playing shows what **Plays first**. Press Play on 
 
 - Tap an episode to open its page. Tap an audiobook, a track or a station to play it.
 - Each row has **Remove**, **Up**, **Down** and a drag handle.
-- **Hold a row** (on the phone) for Play now, Jump up 10, Move to top and Move to bottom.
+- **⋮** on a row has Play now, **Jump up 10**, **Jump down 10**, Move to top, Move to bottom and **Not interested**. On the phone, holding the row opens the same list.
 - **Select** picks several rows to move or remove together.
 - Every removal can be undone from the message that appears.
 - **Just finished**, above what is playing, is the episode that finished last. Tap it to play it again from the start.

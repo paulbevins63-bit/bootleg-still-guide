@@ -9,7 +9,7 @@ Put your shows into playlists, such as Fiction, News or Catholic, and see one gr
 
 ## Switching
 
-Tap the **Playlist** button under the title of Podcasts, Up Next, Episodes or Library, and choose one. All four change together:
+The name of the playlist you're in is under the title of Podcasts, Up Next, Episodes and Library. Tap **Switch playlist** below it, and choose one. All four change together:
 
 - **Podcasts**, **Episodes** and **Library** show only that playlist's shows.
 - **Up Next** becomes that playlist's own, in its own order and at its own place.
@@ -20,7 +20,7 @@ Tap the **Playlist** button under the title of Podcasts, Up Next, Episodes or Li
 
 ## Making a playlist
 
-1. Tap the **Playlist** button, then **New playlist**, and give it a name.
+1. Tap **Switch playlist**, then **New playlist**, and give it a name.
 2. Tick the shows that belong in it.
 3. Tap **Save**.
 
@@ -34,7 +34,7 @@ A playlist keeps its own Up Next filled with the newest unplayed episodes of its
 - The next 10 are downloaded. The rest wait, and download as they move up.
 - One you take out stays out.
 
-To change it, tap **Auto-fill** on Up Next, or in the **Playlist** button's menu. Choose from 10 to 50, or turn it off. **Settings → Podcasts → Auto-fill playlists** lists them all. Unfiltered is off until you turn it on.
+To change it, tap **Auto-fill** on Up Next, or in the **Switch playlist** menu. Choose from 10 to 50, or turn it off. **Settings → Podcasts → Auto-fill playlists** lists them all. Unfiltered is off until you turn it on.
 
 > Clearing a playlist's Up Next also turns its auto-fill off, or it would fill straight up again. **Undo** puts both back.
 
@@ -53,6 +53,10 @@ An episode you add or download goes on its own show's playlist, whichever playli
 
 The **Episodes** tab lists everything the chosen playlist's shows released in the last 31 days, newest first. Each has **Download** and **Add** buttons, and **⋮** for more. After 31 days an episode drops off the list; find it on its show's own page, from Library.
 
-**Pick several** at the top gives each episode a tick box. Tick the ones you want, or **All**, then tap **Add to Up Next** or **Download**.
+Tabs sort them: **Unplayed** (what's still to hear), **Played**, **Skipped** and **All**.
+
+**Pick several** at the top gives each episode a tick box. Tick the ones you want, or **All**, then tap **Add to Up Next**, **Download** or **Not interested**.
+
+An episode you don't want? **Not interested**, in its **⋮** menu, takes it off the list without marking it played. See "Your library".
 
 ![The Episodes tab](images/episodes.png)
