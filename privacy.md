@@ -44,12 +44,12 @@ Only one thing looks at your screen: importing a playlist from another app's scr
 
 ## What the app fetches from the internet
 
-The app goes online only to fetch what you ask for, straight from where it lives. Each of these places sees your device's internet address, as any website does, and nothing else about you.
+The app goes online only to fetch what you ask for, straight from where it lives. Each of these places sees your device's internet address, as any website does, and nothing else about you except what's listed here.
 
 - **Podcasts:** each show's feed, episodes, artwork, chapters and transcripts, from the show's own publisher. A feed that needs a password gets it, over https only, and no other server does.
 - **Finding shows:** the words you search for go to Apple's public podcast directory. No account, nothing else.
-- **Radio:** the Radio Browser station directory, then the station's own stream and logo.
-- **Books:** the words you search for go to Standard Ebooks and Wikisource, and a book you download comes from there. Project Gutenberg's list of books is downloaded once and searched on your device. Audiobooks come from LibriVox, whose recordings are kept at the Internet Archive. Other libraries' links open in your own web browser. A website you type in yourself opens inside Bootleg Still, and may keep its own cookies, as any website does. A web page you choose to read comes from its own site.
+- **Radio:** the words you search for go to the Radio Browser station directory, with your state or country, so stations near you come first. That's the area you picked in Radio, or your phone's region setting if you haven't picked one. The app never uses your phone's location. The station's own stream and logo then come from wherever the station keeps them.
+- **Books:** the words you search for go to Standard Ebooks and Wikisource, and a book you download comes from there. Project Gutenberg's list of books is downloaded once and searched on your device. For audiobooks, the title, author or reader you search for goes to LibriVox, whose recordings are kept at the Internet Archive. Other libraries' links open in your own web browser. A website you type in yourself opens inside Bootleg Still, and may keep its own cookies, as any website does. A web page you choose to read comes from its own site.
 - **Whisper's speech models:** downloaded once, when you choose one, from Hugging Face.
 - **Read Aloud** speaks with your phone's own voices. Some voice engines (Google's, for one) use the internet for some voices; that is the engine's choice, set in Android's settings.
 - **Cast** and **Play on my PC** talk only to devices on your own home network. A PC takes orders only from a phone that typed the code the PC showed.
